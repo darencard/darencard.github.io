@@ -1,0 +1,302 @@
+---
+import '../styles/themes.css';
+import '../styles/global.css';
+import { SITE } from '../data/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+  ogImage?: string;
+  noIndex?: boolean;
+}
+
+const {
+  title = SITE.fullName,
+  description = SITE.description,
+  ogImage = SITE.avatar,
+  noIndex = false,
+} = Astro.props;
+
+const pageTitle = title === SITE.fullName ? title : `${title} — ${SITE.name}`;
+const canonicalURL = new URL(Astro.url.pathname, SITE.url);
+const pathname = Astro.url.pathname;
+
+function isActive(href: string) {
+  if (href === '/') return pathname === '/';
+  return pathname.startsWith(href);
+}
+---
+
+<!doctype html>
+<html lang="en" data-theme-preset="editorial" data-mode="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    <link rel="icon" href="/favicon.ico" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title={`${SITE.fullName} — Blog RSS`}
+      href="/rss.xml"
+    />
+    {noIndex && <meta name="robots" content="noindex,follow" />}
+
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={new URL(ogImage, SITE.url)} />
+
+    <meta name="google-site-verification" content="7SgIiBGst5Hz67nXw4sjWqz2AU2kmHZuTnem3mX6g6U" />
+
+    <!-- Fonts for the 7 switchable theme presets -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme preset & light/dark mode before first paint -->
+    <script is:inline>
+      (function () {
+        try {
+          var preset = localStorage.getItem('dc-theme-preset') || 'herpetology';
+          var savedMode = localStorage.getItem('dc-theme-mode');
+          var mode =
+            savedMode ||
+            (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme-preset', preset);
+          document.documentElement.setAttribute('data-mode', mode);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Pagefind UI CSS -->
+    <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+
+    <!-- Google Analytics (preserved from existing site) -->
+    {SITE.analyticsId && (
+      <>
+        <script
+          is:inline
+          async
+          src={`https://www.googletagmanager.com/gtag/js?id=${SITE.analyticsId}`}
+        />
+        <script is:inline define:vars={{ analyticsId: SITE.analyticsId }}>
+          window.dataLayer = window.dataLayer || [];
+          function gtag() {
+            dataLayer.push(arguments);
+          }
+          gtag('js', new Date());
+          gtag('config', analyticsId);
+        </script>
+      </>
+    )}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand">{SITE.fullName}</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-toggle"
+          id="mobile-menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+
+        <div class="nav-wrap" id="nav-wrap">
+          <nav class="site-nav" aria-label="Primary navigation">
+            {SITE.nav.map((item) => (
+              <a href={item.href} class={isActive(item.href) ? 'active' : ''}>
+                {item.label}
+              </a>
+            ))}
+          </nav>
+
+          <div class="header-controls">
+            <button
+              type="button"
+              class="icon-btn"
+              id="open-search-btn"
+              aria-label="Search site"
+              title="Search blog & publications (Cmd/Ctrl+K)"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <span>Search</span>
+            </button>
+
+            <select
+              id="theme-preset-select"
+              class="preset-select"
+              aria-label="Choose visual theme preset"
+              title="Switch visual theme preset to compare designs"
+            >
+              <optgroup label="Custom Themes">
+                <option value="herpetology">Field Herpetology</option>
+                <option value="chromatin">Chromatin Lab</option>
+                <option value="specimen">Museum Specimen</option>
+                <option value="outback">Outback Dusk</option>
+              </optgroup>
+              <optgroup label="Baseline Themes">
+                <option value="editorial">Editorial</option>
+                <option value="modern">Modern</option>
+                <option value="academic">Academic</option>
+              </optgroup>
+            </select>
+
+            <button
+              type="button"
+              class="icon-btn"
+              id="theme-mode-btn"
+              aria-label="Toggle dark or light mode"
+              title="Toggle light / dark mode"
+            >
+              <span id="theme-mode-label">Dark</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          &copy; {new Date().getFullYear()} {SITE.fullName} &middot; Built with Astro &amp; Quarto
+        </div>
+        <div class="footer-links">
+          <a href="/cv/">CV &amp; Resume</a>
+          <a href="/rss.xml">RSS</a>
+          <a href="https://github.com/darencard" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/darencard" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://twitter.com/darencard" target="_blank" rel="noopener">X / Twitter</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Pagefind Search Modal -->
+    <dialog id="search-dialog" class="search-dialog" aria-label="Search site">
+      <div class="search-dialog-header">
+        <strong>Search Blog &amp; Publications</strong>
+        <button type="button" class="icon-btn" id="close-search-btn" aria-label="Close search">
+          Esc
+        </button>
+      </div>
+      <div class="search-dialog-body">
+        <div id="search-ui"></div>
+      </div>
+    </dialog>
+
+    <script is:inline>
+      (function () {
+        var root = document.documentElement;
+        var presetSelect = document.getElementById('theme-preset-select');
+        var modeBtn = document.getElementById('theme-mode-btn');
+        var modeLabel = document.getElementById('theme-mode-label');
+        var mobileBtn = document.getElementById('mobile-menu-btn');
+        var navWrap = document.getElementById('nav-wrap');
+        var searchDialog = document.getElementById('search-dialog');
+        var openSearchBtn = document.getElementById('open-search-btn');
+        var closeSearchBtn = document.getElementById('close-search-btn');
+        var searchInitialized = false;
+
+        function syncControls() {
+          var preset = root.getAttribute('data-theme-preset') || 'editorial';
+          var mode = root.getAttribute('data-mode') || 'light';
+          if (presetSelect) presetSelect.value = preset;
+          if (modeLabel) modeLabel.textContent = mode === 'dark' ? 'Light' : 'Dark';
+        }
+
+        syncControls();
+
+        if (presetSelect) {
+          presetSelect.addEventListener('change', function () {
+            var val = presetSelect.value;
+            root.setAttribute('data-theme-preset', val);
+            try { localStorage.setItem('dc-theme-preset', val); } catch (e) {}
+          });
+        }
+
+        if (modeBtn) {
+          modeBtn.addEventListener('click', function () {
+            var next = root.getAttribute('data-mode') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-mode', next);
+            try { localStorage.setItem('dc-theme-mode', next); } catch (e) {}
+            syncControls();
+          });
+        }
+
+        if (mobileBtn && navWrap) {
+          mobileBtn.addEventListener('click', function () {
+            var isOpen = navWrap.classList.toggle('open');
+            mobileBtn.setAttribute('aria-expanded', String(isOpen));
+          });
+        }
+
+        function initSearch() {
+          if (searchInitialized) return;
+          searchInitialized = true;
+          var s = document.createElement('script');
+          s.src = '/pagefind/pagefind-ui.js';
+          s.onload = function () {
+            if (window.PagefindUI) {
+              new window.PagefindUI({
+                element: '#search-ui',
+                showSubResults: true,
+                showImages: false,
+              });
+            }
+          };
+          s.onerror = function () {
+            var el = document.getElementById('search-ui');
+            if (el) {
+              el.innerHTML =
+                '<p style="color:var(--text-muted)">Search index is generated during <code>npm run build</code>.</p>';
+            }
+          };
+          document.head.appendChild(s);
+        }
+
+        function openSearch() {
+          if (!searchDialog) return;
+          initSearch();
+          searchDialog.showModal();
+          setTimeout(function () {
+            var input = searchDialog.querySelector('input');
+            if (input) input.focus();
+          }, 80);
+        }
+
+        if (openSearchBtn) openSearchBtn.addEventListener('click', openSearch);
+        if (closeSearchBtn && searchDialog) {
+          closeSearchBtn.addEventListener('click', function () { searchDialog.close(); });
+        }
+        if (searchDialog) {
+          searchDialog.addEventListener('click', function (e) {
+            if (e.target === searchDialog) searchDialog.close();
+          });
+        }
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            openSearch();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

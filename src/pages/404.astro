@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Page Not Found" noIndex={true}>
+  <div class="container" style="text-align:center; padding: 4rem 1.25rem;">
+    <span class="eyebrow">404</span>
+    <h1>Page Not Found</h1>
+    <p style="max-width:48ch; margin: 0 auto 1.75rem;">
+      Sorry, that page doesn't exist or has moved. Try searching the site or heading back home.
+    </p>
+    <div style="display:flex; justify-content:center; gap:0.75rem; flex-wrap:wrap;">
+      <a href="/" class="btn btn-primary">Go Home</a>
+      <a href="/blog/" class="btn btn-secondary">Browse Blog</a>
+    </div>
+  </div>
+</BaseLayout>

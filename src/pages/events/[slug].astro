@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+export async function getStaticPaths() {
+  const events = await getCollection('events');
+  return events.map((event) => ({
+    params: { slug: event.slug },
+    props: { event },
+  }));
+}
+
+interface Props {
+  event: CollectionEntry<'events'>;
+}
+
+const { event } = Astro.props;
+const { Content } = await event.render();
+const fmtDate = event.data.date.toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+---
+
+<BaseLayout title={event.data.title} noIndex={true}>
+  <div class="container" style="max-width: 820px;">
+    <a href="/events/" style="font-size:0.88rem; text-decoration:none; color:var(--text-muted);">
+      &larr; All Archived Events
+    </a>
+    <header class="page-header" style="margin-top:0.75rem;">
+      <span class="eyebrow">{fmtDate}</span>
+      <h1>{event.data.title}</h1>
+    </header>
+    <div class="prose" style="max-width:100%;">
+      <Content />
+    </div>
+  </div>
+</BaseLayout>

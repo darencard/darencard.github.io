@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const events = (await getCollection('events')).sort(
+  (a, b) => b.data.date.getTime() - a.data.date.getTime()
+);
+
+function fmtDate(d: Date) {
+  return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+}
+---
+
+<BaseLayout title="Events & Workshops" noIndex={true}>
+  <div class="container" style="max-width: 820px;">
+    <header class="page-header">
+      <span class="eyebrow">Archived Events</span>
+      <h1>Workshops &amp; Events</h1>
+      <p class="page-lead">Past Software &amp; Data Carpentry workshops preserved from the archive.</p>
+    </header>
+
+    <div style="display:flex; flex-direction:column; gap:0.85rem;">
+      {events.map((ev) => (
+        <a href={`/events/${ev.slug}/`} class="card" style="text-decoration:none;">
+          <div style="font-family:var(--font-mono); font-size:0.78rem; color:var(--text-muted);">
+            {fmtDate(ev.data.date)}
+          </div>
+          <h3 style="margin:0.25rem 0 0; color:var(--text);">{ev.data.title}</h3>
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

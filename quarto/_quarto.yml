@@ -1,0 +1,8 @@
+project:
+  type: default
+  output-dir: ../src/content/blog
+
+format:
+  gfm:
+    variant: +yaml_metadata_block
+    preserve-yaml: true

@@ -1,0 +1,184 @@
+{
+  "updatedAt": "2026-12-30",
+  "source": "OpenAlex (author profile) + curated publications.json",
+  "collaboratorDataLive": false,
+  "orcid": "0000-0002-1629-5726",
+  "openAlexId": "A5036483166",
+  "googleScholarId": "umOwsMAAAAAJ",
+  "metrics": {
+    "curatedPublications": 49,
+    "firstAuthorPublications": 10,
+    "openAlexWorks": 82,
+    "totalCitations": 2830,
+    "hIndex": 31,
+    "i10Index": 45,
+    "meanCitations": 57.8,
+    "medianCitations": null,
+    "twoYrMeanCitedness": 2.83,
+    "uniqueCoauthors": null,
+    "uniqueInstitutions": 5,
+    "uniqueCountries": 1
+  },
+  "byYear": [
+    {
+      "year": 2013,
+      "citations": 1,
+      "publications": 2,
+      "oaWorks": 1
+    },
+    {
+      "year": 2014,
+      "citations": 38,
+      "publications": 3,
+      "oaWorks": 4
+    },
+    {
+      "year": 2015,
+      "citations": 81,
+      "publications": 4,
+      "oaWorks": 3
+    },
+    {
+      "year": 2016,
+      "citations": 110,
+      "publications": 4,
+      "oaWorks": 6
+    },
+    {
+      "year": 2017,
+      "citations": 141,
+      "publications": 10,
+      "oaWorks": 11
+    },
+    {
+      "year": 2018,
+      "citations": 188,
+      "publications": 8,
+      "oaWorks": 8
+    },
+    {
+      "year": 2019,
+      "citations": 261,
+      "publications": 7,
+      "oaWorks": 11
+    },
+    {
+      "year": 2020,
+      "citations": 247,
+      "publications": 1,
+      "oaWorks": 1
+    },
+    {
+      "year": 2021,
+      "citations": 312,
+      "publications": 3,
+      "oaWorks": 6
+    },
+    {
+      "year": 2022,
+      "citations": 310,
+      "publications": 3,
+      "oaWorks": 4
+    },
+    {
+      "year": 2023,
+      "citations": 272,
+      "publications": 2,
+      "oaWorks": 5
+    },
+    {
+      "year": 2024,
+      "citations": 249,
+      "publications": 1,
+      "oaWorks": 0
+    },
+    {
+      "year": 2025,
+      "citations": 301,
+      "publications": 1,
+      "oaWorks": 3
+    },
+    {
+      "year": 2026,
+      "citations": 317,
+      "publications": 2,
+      "oaWorks": 2
+    }
+  ],
+  "topInstitutions": [
+    {
+      "name": "The University of Texas at Arlington",
+      "country": "US",
+      "count": 9
+    },
+    {
+      "name": "Harvard University",
+      "country": "US",
+      "count": 7
+    },
+    {
+      "name": "Broad Institute",
+      "country": "US",
+      "count": 3
+    },
+    {
+      "name": "Dana-Farber Cancer Institute",
+      "country": "US",
+      "count": 2
+    },
+    {
+      "name": "The University of Texas at Austin",
+      "country": "US",
+      "count": 1
+    }
+  ],
+  "topCountries": [
+    {
+      "code": "US",
+      "name": "United States",
+      "count": 5
+    }
+  ],
+  "topJournals": [
+    {
+      "name": "Molecular Ecology",
+      "count": 6
+    },
+    {
+      "name": "Genome Biology and Evolution",
+      "count": 3
+    },
+    {
+      "name": "Molecular Phylogenetics and Evolution",
+      "count": 3
+    },
+    {
+      "name": "Proceedings of the National Academy of Sciences",
+      "count": 2
+    },
+    {
+      "name": "Molecular Biology and Evolution",
+      "count": 2
+    },
+    {
+      "name": "Bioinformatics",
+      "count": 2
+    },
+    {
+      "name": "Methods in Ecology and Evolution",
+      "count": 2
+    },
+    {
+      "name": "Biology Letters",
+      "count": 1
+    },
+    {
+      "name": "Journal of Heredity",
+      "count": 1
+    },
+    {
+      "name": "Animals",
+      "count": 1
+    }
+  ]
+}

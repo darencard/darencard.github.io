@@ -1,0 +1,175 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+export async function getStaticPaths() {
+  const posts = (await getCollection('blog')).sort(
+    (a, b) => b.data.date.getTime() - a.data.date.getTime()
+  );
+
+  return posts.map((post, idx) => ({
+    params: { slug: post.slug },
+    props: {
+      post,
+      prevPost: idx < posts.length - 1 ? posts[idx + 1] : null,
+      nextPost: idx > 0 ? posts[idx - 1] : null,
+    },
+  }));
+}
+
+interface Props {
+  post: CollectionEntry<'blog'>;
+  prevPost: CollectionEntry<'blog'> | null;
+  nextPost: CollectionEntry<'blog'> | null;
+}
+
+const { post, prevPost, nextPost } = Astro.props;
+const { Content } = await post.render();
+
+const words = post.body.split(/\s+/).filter(Boolean).length;
+const readMins = Math.max(1, Math.round(words / 220));
+const fmtDate = post.data.date.toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+---
+
+<BaseLayout title={post.data.title} description={post.data.excerpt}>
+  <article class="container post-article">
+    <a href="/blog/" class="back-link">&larr; Back to Blog</a>
+
+    <header class="page-header post-header">
+      <div class="post-header-meta">
+        <time datetime={post.data.date.toISOString()}>{fmtDate}</time>
+        <span>&middot;</span>
+        <span>{readMins} min read</span>
+        {post.data.sourceType === 'quarto' && <span class="badge-quarto">Quarto</span>}
+      </div>
+      <h1>{post.data.title}</h1>
+      {post.data.excerpt && <p class="page-lead">{post.data.excerpt}</p>}
+      {post.data.tags.length > 0 && (
+        <div class="post-header-tags">
+          {post.data.tags.map((t) => (
+            <span class="tag">{t}</span>
+          ))}
+        </div>
+      )}
+    </header>
+
+    <div class="prose post-body">
+      <Content />
+    </div>
+
+    <nav class="post-pager" aria-label="Post navigation">
+      {prevPost ? (
+        <a href={`/blog/${prevPost.slug}/`} class="card pager-card">
+          <span class="pager-label">&larr; Older Post</span>
+          <strong>{prevPost.data.title}</strong>
+        </a>
+      ) : (
+        <div />
+      )}
+      {nextPost ? (
+        <a href={`/blog/${nextPost.slug}/`} class="card pager-card align-right">
+          <span class="pager-label">Newer Post &rarr;</span>
+          <strong>{nextPost.data.title}</strong>
+        </a>
+      ) : (
+        <div />
+      )}
+    </nav>
+  </article>
+</BaseLayout>
+
+<style>
+  .post-article {
+    max-width: 820px;
+  }
+
+  .back-link {
+    display: inline-block;
+    font-size: 0.88rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--text-muted);
+    margin-bottom: 1.25rem;
+  }
+
+  .back-link:hover {
+    color: var(--accent);
+  }
+
+  .post-header-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 0.65rem;
+  }
+
+  .post-header-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: 1rem;
+  }
+
+  .badge-quarto {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  .post-body {
+    max-width: 100%;
+  }
+
+  .post-pager {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .pager-card {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .pager-card.align-right {
+    text-align: right;
+  }
+
+  .pager-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  .pager-card strong {
+    color: var(--text);
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 640px) {
+    .post-pager {
+      grid-template-columns: 1fr;
+    }
+    .pager-card.align-right {
+      text-align: left;
+    }
+  }
+</style>

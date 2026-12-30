@@ -1,0 +1,448 @@
+---
+import impact from '../data/impact.json';
+import { SITE } from '../data/site';
+
+const { metrics, byYear, topJournals, topInstitutions, topCountries } = impact;
+const maxCite = Math.max(...byYear.map((d) => d.citations), 1);
+const maxPub = Math.max(...byYear.map((d) => d.publications), 1);
+const maxJournal = Math.max(...topJournals.map((j) => j.count), 1);
+const maxInst = Math.max(...topInstitutions.map((i) => i.count), 1);
+const maxCountry = Math.max(...topCountries.map((c) => c.count), 1);
+
+// SVG chart geometry
+const W = 760;
+const H = 210;
+const padL = 42;
+const padR = 16;
+const padT = 16;
+const padB = 30;
+const innerW = W - padL - padR;
+const innerH = H - padT - padB;
+const barStep = innerW / Math.max(byYear.length, 1);
+const barW = Math.max(12, barStep * 0.62);
+
+const yTicks = [0, Math.round(maxCite * 0.5), maxCite];
+---
+
+<section class="impact-shell card" aria-label="Publication impact summary">
+  <div class="impact-head">
+    <div>
+      <span class="eyebrow">Impact Summary</span>
+      <h2 class="impact-title">Citations, Trends &amp; Collaboration Network</h2>
+      <p class="impact-sub">
+        Live metrics synced from <strong>OpenAlex</strong> ({impact.updatedAt}) &middot;
+        Managed with Zotero as master library.
+      </p>
+    </div>
+    <div class="impact-links">
+      <a href={`https://scholar.google.com/citations?user=${SITE.googleScholarId}`} target="_blank" rel="noopener" class="pub-link-btn">
+        Google Scholar &nearr;
+      </a>
+      <a href={`https://orcid.org/${SITE.orcidId}`} target="_blank" rel="noopener" class="pub-link-btn">
+        ORCID &nearr;
+      </a>
+      <a href={`https://openalex.org/authors/${SITE.openAlexId}`} target="_blank" rel="noopener" class="pub-link-btn">
+        OpenAlex &nearr;
+      </a>
+    </div>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <span class="kpi-val">{metrics.totalCitations.toLocaleString()}</span>
+      <span class="kpi-label">Total Citations</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-val">{metrics.hIndex}</span>
+      <span class="kpi-label">h-index</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-val">{metrics.i10Index}</span>
+      <span class="kpi-label">i10-index</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-val">{metrics.curatedPublications}</span>
+      <span class="kpi-label">Papers ({metrics.firstAuthorPublications} 1st)</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-val">{metrics.meanCitations}</span>
+      <span class="kpi-label">Mean Cites / Paper</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-val">{metrics.twoYrMeanCitedness ?? '—'}</span>
+      <span class="kpi-label">2-Yr Mean Citedness</span>
+    </div>
+  </div>
+
+  <div class="chart-box">
+    <div class="chart-header">
+      <span class="chart-title">Annual Citations ({byYear[0]?.year}–{byYear[byYear.length - 1]?.year})</span>
+      <span class="chart-readout" id="chart-readout">Hover a bar for exact yearly stats</span>
+    </div>
+    <svg
+      viewBox={`0 0 ${W} ${H}`}
+      class="trend-svg"
+      role="img"
+      aria-label="Annual citation counts bar chart"
+    >
+      {yTicks.map((t) => {
+        const y = padT + innerH - (t / maxCite) * innerH;
+        return (
+          <g>
+            <line x1={padL} y1={y} x2={W - padR} y2={y} stroke="var(--border)" stroke-dasharray={t === 0 ? undefined : '3 3'} />
+            <text x={padL - 8} y={y + 4} text-anchor="end" fill="var(--text-muted)" font-size="10" font-family="var(--font-mono)">
+              {t}
+            </text>
+          </g>
+        );
+      })}
+
+      {byYear.map((d, i) => {
+        const cx = padL + i * barStep + barStep / 2;
+        const h = (d.citations / maxCite) * innerH;
+        const y = padT + innerH - h;
+        const pubY = padT + innerH - (d.publications / maxPub) * (innerH * 0.85);
+        return (
+          <g
+            class="bar-group"
+            data-year={d.year}
+            data-cites={d.citations}
+            data-pubs={d.publications}
+            data-oa={d.oaWorks ?? 0}
+          >
+            <rect
+              x={cx - barW / 2}
+              y={y}
+              width={barW}
+              height={Math.max(2, h)}
+              rx="3"
+              fill="var(--accent)"
+              opacity="0.86"
+            />
+            <circle cx={cx} cy={pubY} r="3.2" fill="var(--accent-secondary, var(--text))" opacity="0.85" />
+            <text
+              x={cx}
+              y={H - 10}
+              text-anchor="middle"
+              fill="var(--text-muted)"
+              font-size="10"
+              font-family="var(--font-mono)"
+            >
+              {String(d.year).slice(2)}
+            </text>
+          </g>
+        );
+      })}
+    </svg>
+    <div class="chart-legend">
+      <span><i class="legend-swatch bar"></i> Citations / year</span>
+      <span><i class="legend-swatch dot"></i> Curated papers / year</span>
+    </div>
+  </div>
+
+  <div class="breakdown-grid">
+    <div class="breakdown-col">
+      <h3>Top Journals</h3>
+      <ul class="bar-list">
+        {topJournals.slice(0, 6).map((j) => (
+          <li>
+            <div class="bar-row-meta">
+              <span class="bar-name">{j.name}</span>
+              <span class="bar-count">{j.count}</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style={`width:${(j.count / maxJournal) * 100}%`} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="breakdown-col">
+      <h3>
+        {impact.collaboratorDataLive ? 'Collaborating Institutions' : 'Career Affiliations'}
+      </h3>
+      <ul class="bar-list">
+        {topInstitutions.slice(0, 6).map((inst) => (
+          <li>
+            <div class="bar-row-meta">
+              <span class="bar-name">{inst.name}</span>
+              <span class="bar-count">{inst.count}{impact.collaboratorDataLive ? '' : ' yr'}</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill secondary" style={`width:${(inst.count / maxInst) * 100}%`} />
+            </div>
+          </li>
+        ))}
+      </ul>
+      {!impact.collaboratorDataLive && (
+        <p class="data-note">
+          Full coauthor institutions auto-populate when the GitHub Action runs <code>fetch-impact.mjs</code>.
+        </p>
+      )}
+    </div>
+
+    <div class="breakdown-col">
+      <h3>Collaborator Countries</h3>
+      <ul class="bar-list">
+        {topCountries.slice(0, 6).map((c) => (
+          <li>
+            <div class="bar-row-meta">
+              <span class="bar-name">{c.name} <small>({c.code})</small></span>
+              <span class="bar-count">{c.count}</span>
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" style={`width:${(c.count / maxCountry) * 100}%`} />
+            </div>
+          </li>
+        ))}
+      </ul>
+      {!impact.collaboratorDataLive && (
+        <p class="data-note">
+          OpenAlex <code>/works</code> was rate-limited during local build; scheduled sync fills all collaborating countries.
+        </p>
+      )}
+    </div>
+  </div>
+</section>
+
+<script is:inline>
+  (function () {
+    var readout = document.getElementById('chart-readout');
+    if (!readout) return;
+    document.querySelectorAll('.bar-group').forEach(function (g) {
+      g.addEventListener('mouseenter', function () {
+        var n = Number(g.dataset.pubs || 0);
+        readout.textContent =
+          g.dataset.year +
+          ': ' +
+          g.dataset.cites +
+          ' citations · ' +
+          n +
+          (n === 1 ? ' paper' : ' papers');
+      });
+    });
+  })();
+</script>
+
+<style>
+  .impact-shell {
+    margin-bottom: 1.75rem;
+    padding: 1.5rem;
+  }
+
+  .impact-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .impact-title {
+    margin: 0 0 0.25rem;
+    font-size: 1.45rem;
+  }
+
+  .impact-sub {
+    margin: 0;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+
+  .impact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .pub-link-btn {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.3rem 0.65rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    color: var(--text);
+    background: var(--bg);
+  }
+
+  .pub-link-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .kpi-card {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .kpi-val {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--accent);
+    line-height: 1.1;
+  }
+
+  .kpi-label {
+    font-size: 0.76rem;
+    color: var(--text-secondary);
+  }
+
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.9rem 1rem 0.75rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .chart-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .chart-title {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .chart-readout {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--accent);
+  }
+
+  .trend-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .bar-group {
+    cursor: pointer;
+  }
+
+  .bar-group:hover rect {
+    opacity: 1;
+  }
+
+  .chart-legend {
+    display: flex;
+    gap: 1.2rem;
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    margin-top: 0.4rem;
+  }
+
+  .legend-swatch {
+    display: inline-block;
+    margin-right: 0.35rem;
+    vertical-align: middle;
+  }
+
+  .legend-swatch.bar {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  .legend-swatch.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent-secondary, var(--text));
+  }
+
+  .breakdown-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .breakdown-col h3 {
+    font-size: 0.96rem;
+    margin: 0 0 0.65rem;
+    color: var(--text);
+  }
+
+  .bar-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .bar-row-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .bar-name {
+    color: var(--text-secondary);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .bar-name small {
+    color: var(--text-muted);
+  }
+
+  .bar-count {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--text);
+    font-weight: 600;
+  }
+
+  .bar-track {
+    height: 6px;
+    background: var(--bg-subtle);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .bar-fill {
+    height: 100%;
+    background: var(--accent);
+    border-radius: 999px;
+  }
+
+  .bar-fill.secondary {
+    background: var(--accent-secondary, var(--accent));
+  }
+
+  .data-note {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin: 0.65rem 0 0;
+    line-height: 1.45;
+  }
+</style>

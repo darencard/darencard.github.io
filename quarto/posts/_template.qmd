@@ -1,0 +1,21 @@
+---
+title: "Example Quarto Blog Post"
+date: "2027-01-15"
+excerpt: "Template showing how future buildable .qmd posts render into the Astro blog."
+tags: ["Bioinformatics", "Quarto"]
+sourceType: "quarto"
+draft: true
+---
+
+This template demonstrates how you can write future posts in **Quarto** (`.qmd`) with executable R, Python, or Julia code blocks and have them render automatically into the Astro blog with matching typography, theme presets, dark mode, and search.
+
+## Setup
+
+Copy this file to `quarto/posts/YYYY-MM-DD-your-slug.qmd`, remove `draft: true`, and run:
+
+```bash
+npm run render:quarto
+npm run build
+```
+
+When you push to the default branch, `.github/workflows/deploy.yml` runs Quarto and Astro automatically.

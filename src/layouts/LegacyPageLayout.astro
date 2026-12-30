@@ -1,0 +1,18 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+const { frontmatter } = Astro.props;
+const title = frontmatter?.title || 'Page';
+---
+
+<BaseLayout title={title} noIndex={title.includes('Evolution 2021')}>
+  <div class="container" style="max-width: 820px;">
+    <header class="page-header">
+      <span class="eyebrow">Archived Page</span>
+      <h1>{title}</h1>
+    </header>
+    <div class="prose" style="max-width:100%;">
+      <slot />
+    </div>
+  </div>
+</BaseLayout>

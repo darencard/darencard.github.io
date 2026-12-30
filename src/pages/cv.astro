@@ -1,0 +1,157 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+
+const experience = [
+  {
+    period: 'Current',
+    role: 'Computational Biologist',
+    org: 'Stealth Biotechnology Project (Industry)',
+    summary: 'Leading computational biology and analytical workflows on a stealth-stage R&D initiative.',
+  },
+  {
+    period: 'Previous',
+    role: 'Computational Biologist',
+    org: 'Broad Institute of MIT & Harvard',
+    summary: 'Investigated chromatin structure and gene regulation in human cancer and organism development.',
+  },
+  {
+    period: '2018 – Previous',
+    role: 'NSF Postdoctoral Research Fellow',
+    org: 'Harvard University (Edwards Lab)',
+    summary: 'Comparative and functional genomics of vertebrate adaptation (Australian Lerista skinks) and museum genomics.',
+  },
+  {
+    period: '2012 – 2018',
+    role: 'Ph.D. Candidate & Graduate Research Assistant',
+    org: 'University of Texas at Arlington (Castoe Lab)',
+    summary: 'Evolutionary genomics of squamate reptiles, invasive Burmese python adaptation, boa constrictor dwarfism, and genome assembly. Co-founded UTA Carpentries.',
+  },
+];
+
+const education = [
+  {
+    year: '2018',
+    degree: 'Ph.D., Quantitative Biology',
+    institution: 'University of Texas at Arlington',
+  },
+  {
+    year: '2012',
+    degree: 'B.S., Conservation Biology',
+    institution: 'SUNY College of Environmental Science and Forestry (ESF)',
+  },
+];
+---
+
+<BaseLayout
+  title="CV & Resume"
+  description="Curriculum vitae and career summary for Daren Card, Ph.D."
+>
+  <div class="container">
+    <header class="page-header">
+      <span class="eyebrow">CV &amp; Resume</span>
+      <h1>Curriculum Vitae &amp; Resume</h1>
+      <p class="page-lead">
+        A summary of my academic and industry career across computational biology, genomics, and
+        evolutionary biology.
+      </p>
+    </header>
+
+    <div class="draft-note">
+      <span>Draft timeline</span> &middot; Dates and current role can be updated anytime
+    </div>
+
+    <div class="download-row">
+      <a href={SITE.cvPdf} class="btn btn-primary" target="_blank" rel="noopener">
+        Download Academic CV (PDF, 2023-05-19)
+      </a>
+      <span class="resume-slot">
+        Industry Resume PDF slot ready &mdash; drop a file into <code>public/assets/</code> to link it here.
+      </span>
+    </div>
+
+    <section class="cv-section">
+      <h2>Experience</h2>
+      <div class="timeline">
+        {experience.map((item) => (
+          <article class="card timeline-item">
+            <div class="timeline-period">{item.period}</div>
+            <h3>{item.role}</h3>
+            <div class="timeline-org">{item.org}</div>
+            <p>{item.summary}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="edu-grid">
+        {education.map((ed) => (
+          <article class="card">
+            <div class="timeline-period">{ed.year}</div>
+            <h3>{ed.degree}</h3>
+            <p style="margin:0">{ed.institution}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .download-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .resume-slot {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+
+  .cv-section {
+    margin-top: 2rem;
+  }
+
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .timeline-item h3 {
+    margin: 0.2rem 0 0.25rem;
+  }
+
+  .timeline-item p {
+    margin: 0.5rem 0 0;
+    font-size: 0.94rem;
+  }
+
+  .timeline-period {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .timeline-org {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+  }
+
+  .edu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+
+  .edu-grid h3 {
+    margin: 0.2rem 0 0.35rem;
+  }
+</style>

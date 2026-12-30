@@ -1,0 +1,293 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog'))
+  .filter((p) => !p.data.draft)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+
+const years = Array.from(new Set(posts.map((p) => p.data.date.getUTCFullYear()))).sort((a, b) => b - a);
+const tags = Array.from(new Set(posts.flatMap((p) => p.data.tags))).sort();
+
+function fmtDate(d: Date) {
+  return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+}
+---
+
+<BaseLayout
+  title="Blog"
+  description="Bioinformatics tutorials, computational genomics notes, and scientific reflections by Daren Card."
+>
+  <div class="container">
+    <header class="page-header row-end">
+      <div>
+        <span class="eyebrow">Blog &amp; Notes</span>
+        <h1>News, Notes &amp; Tutorials</h1>
+        <p class="page-lead">
+          {posts.length} posts covering genomics, bioinformatics workflows, R &amp; Python, and science.
+          Future posts authored in Quarto render seamlessly into this same stream.
+        </p>
+      </div>
+      <a href="/rss.xml" class="btn btn-secondary">RSS Feed</a>
+    </header>
+
+    <section class="blog-controls card" aria-label="Filter blog posts">
+      <div class="controls-top">
+        <input
+          type="search"
+          id="blog-search"
+          class="blog-search"
+          placeholder="Filter posts by title, tag, or excerpt..."
+          aria-label="Filter blog posts"
+        />
+        <button type="button" id="blog-reset" class="icon-btn">Reset</button>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Year</span>
+        <div class="chip-row" id="blog-year-filters">
+          <button type="button" class="tag active" data-year="all">All</button>
+          {years.map((y) => (
+            <button type="button" class="tag" data-year={String(y)}>{y}</button>
+          ))}
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Tag</span>
+        <div class="chip-row" id="blog-tag-filters">
+          <button type="button" class="tag active" data-tag="all">All</button>
+          {tags.map((t) => (
+            <button type="button" class="tag" data-tag={t}>{t}</button>
+          ))}
+        </div>
+      </div>
+
+      <div class="results-count" id="blog-count">
+        Showing {posts.length} of {posts.length} posts
+      </div>
+    </section>
+
+    <div class="post-list" id="post-list">
+      {posts.map((post) => {
+        const y = String(post.data.date.getUTCFullYear());
+        return (
+          <article
+            class="post-row card"
+            data-year={y}
+            data-tags={post.data.tags.join('|')}
+            data-search={`${post.data.title} ${post.data.excerpt} ${post.data.tags.join(' ')} ${y}`.toLowerCase()}
+          >
+            <div class="post-row-top">
+              <time datetime={post.data.date.toISOString()}>{fmtDate(post.data.date)}</time>
+              {post.data.sourceType === 'quarto' && <span class="badge-quarto">Quarto</span>}
+              <div class="post-tags">
+                {post.data.tags.map((t) => (
+                  <span class="tag">{t}</span>
+                ))}
+              </div>
+            </div>
+            <h2>
+              <a href={`/blog/${post.slug}/`}>{post.data.title}</a>
+            </h2>
+            {post.data.excerpt && <p>{post.data.excerpt}</p>}
+          </article>
+        );
+      })}
+    </div>
+  </div>
+</BaseLayout>
+
+<script is:inline>
+  (function () {
+    var searchInput = document.getElementById('blog-search');
+    var resetBtn = document.getElementById('blog-reset');
+    var countEl = document.getElementById('blog-count');
+    var yearBtns = document.querySelectorAll('#blog-year-filters button');
+    var tagBtns = document.querySelectorAll('#blog-tag-filters button');
+    var rows = document.querySelectorAll('.post-row');
+
+    var selectedYear = 'all';
+    var selectedTag = 'all';
+
+    function filter() {
+      var q = (searchInput.value || '').trim().toLowerCase();
+      var shown = 0;
+
+      rows.forEach(function (el) {
+        var mYear = selectedYear === 'all' || el.dataset.year === selectedYear;
+        var tags = (el.dataset.tags || '').split('|');
+        var mTag = selectedTag === 'all' || tags.indexOf(selectedTag) !== -1;
+        var mQuery = !q || (el.dataset.search || '').indexOf(q) !== -1;
+        var vis = mYear && mTag && mQuery;
+        el.style.display = vis ? '' : 'none';
+        if (vis) shown++;
+      });
+
+      countEl.textContent = 'Showing ' + shown + ' of ' + rows.length + ' posts';
+    }
+
+    yearBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        yearBtns.forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        selectedYear = b.dataset.year;
+        filter();
+      });
+    });
+
+    tagBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        tagBtns.forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        selectedTag = b.dataset.tag;
+        filter();
+      });
+    });
+
+    searchInput.addEventListener('input', filter);
+    resetBtn.addEventListener('click', function () {
+      searchInput.value = '';
+      selectedYear = 'all';
+      selectedTag = 'all';
+      yearBtns.forEach(function (x, i) { x.classList.toggle('active', i === 0); });
+      tagBtns.forEach(function (x, i) { x.classList.toggle('active', i === 0); });
+      filter();
+    });
+  })();
+</script>
+
+<style>
+  .row-end {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .blog-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .controls-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .blog-search {
+    flex: 1 1 260px;
+    height: 38px;
+    padding: 0 0.85rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+  }
+
+  .blog-search:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.85rem;
+  }
+
+  .filter-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    min-width: 40px;
+  }
+
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .chip-row button {
+    cursor: pointer;
+    font-family: var(--font-body);
+  }
+
+  .results-count {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+    padding-top: 0.65rem;
+  }
+
+  .post-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .post-row {
+    padding: 1.2rem 1.35rem;
+  }
+
+  .post-row-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .post-row-top time {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  .post-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+  }
+
+  .badge-quarto {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.14rem 0.5rem;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  .post-row h2 {
+    margin: 0 0 0.35rem;
+    font-size: 1.28rem;
+  }
+
+  .post-row h2 a {
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .post-row h2 a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+
+  .post-row p {
+    margin: 0;
+    font-size: 0.93rem;
+    color: var(--text-secondary);
+  }
+</style>

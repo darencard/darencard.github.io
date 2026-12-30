@@ -1,0 +1,60 @@
+name: Sync Publications & Impact Metrics
+
+on:
+  schedule:
+    # Run on the 1st of every month at 09:00 UTC
+    - cron: '0 9 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh Impact Metrics (OpenAlex)
+        run: node scripts/fetch-impact.mjs
+        env:
+          ORCID_ID: '0000-0002-1629-5726'
+
+      - name: Discover new papers & export Zotero master copy (when secrets are set)
+        env:
+          ZOTERO_LIBRARY_ID: ${{ secrets.ZOTERO_LIBRARY_ID }}
+          ZOTERO_API_KEY: ${{ secrets.ZOTERO_API_KEY }}
+          ZOTERO_COLLECTION_KEY: ${{ secrets.ZOTERO_COLLECTION_KEY }}
+          ZOTERO_LIBRARY_TYPE: 'users'
+          ORCID_ID: '0000-0002-1629-5726'
+        run: |
+          if [ -n "$ZOTERO_LIBRARY_ID" ] && [ -n "$ZOTERO_API_KEY" ]; then
+            node scripts/zotero-sync.mjs --discover
+            node scripts/zotero-sync.mjs --export
+          else
+            echo "Zotero secrets not configured yet — running dry-run report only."
+            node scripts/zotero-sync.mjs --dry-run
+          fi
+
+      - name: Commit updated metrics/publications if changed
+        run: |
+          if [ -n "$(git status --porcelain src/data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src/data/impact.json src/data/publications.json
+            git commit -m "chore: refresh publication impact metrics & Zotero export"
+            git push
+          else
+            echo "No changes to commit."
+          fi

@@ -1,0 +1,320 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../data/site';
+
+const posts = (await getCollection('blog'))
+  .filter((p) => !p.data.draft)
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
+  .slice(0, 4);
+
+const themes = [
+  {
+    number: '01',
+    title: 'Journeyman Scientist',
+    body: 'I have moved deliberately across biological scales and institutions—from field ecology and conservation, to evolutionary genomics, to human chromatin biology, and now into biotech R&D. Learning new domains and translating ideas across boundaries is what drives my work.',
+  },
+  {
+    number: '02',
+    title: 'Evolutionary Biologist',
+    body: 'Trained in phylogenomics, population genetics, and comparative genomics, I am deeply curious about how genomes change over time, how selection shapes complex traits, and what natural diversity can teach us about biology as a whole.',
+  },
+  {
+    number: '03',
+    title: 'Computational Biologist',
+    body: 'I build reproducible pipelines, statistical workflows, and analytical tools for large-scale genomic and functional genomic datasets—bridging high-throughput sequencing data, genome structure, and biological interpretation.',
+  },
+  {
+    number: '04',
+    title: 'Naturalist',
+    body: 'My career started outdoors studying reptiles, biodiversity, and conservation biology. Natural history continues to ground how I think about living systems—reminding me that the richest biological puzzles begin in the real world.',
+  },
+  {
+    number: '05',
+    title: 'Entrepreneur',
+    body: 'I enjoy turning scientific curiosity and technical rigor into practical solutions. Whether co-founding campus training initiatives or contributing to stealth-stage industry innovation, I am drawn to building things from first principles.',
+  },
+];
+
+function fmtDate(d: Date) {
+  return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+}
+---
+
+<BaseLayout title={SITE.fullName}>
+  <div class="container">
+    <section class="hero">
+      <div class="hero-media">
+        <img src={SITE.avatar} alt={SITE.fullName} width="240" height="240" />
+      </div>
+      <div class="hero-body">
+        <span class="eyebrow">About</span>
+        <h1>{SITE.fullName}</h1>
+        <p class="hero-lead">
+          Computational &amp; evolutionary biologist currently working in industry on a stealth
+          science project. Previously at the <strong>Broad Institute of MIT &amp; Harvard</strong>,
+          <strong>Harvard University</strong>, and the <strong>University of Texas at Arlington</strong>.
+        </p>
+
+        <div class="draft-note">
+          <span>Draft starter copy</span> &middot; Ready for you to refine anytime
+        </div>
+
+        <div class="hero-actions">
+          <a href="/research/" class="btn btn-primary">Explore Research</a>
+          <a href="/publications/" class="btn btn-secondary">Publications</a>
+          <a href="/cv/" class="btn btn-secondary">CV &amp; Resume</a>
+        </div>
+
+        <div class="social-row">
+          {SITE.socials.map((s) => (
+            <a
+              href={s.href}
+              target="_blank"
+              rel="noopener"
+              class="social-link"
+            >
+              {s.label}
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Five Themes That Define My Work</h2>
+        <p>A brief snapshot of the perspectives I bring to science, technology, and building.</p>
+      </div>
+      <div class="themes-grid">
+        {themes.map((t) => (
+          <article class="card theme-card">
+            <span class="theme-num">{t.number}</span>
+            <h3>{t.title}</h3>
+            <p>{t.body}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card cv-banner">
+        <div>
+          <span class="eyebrow">Curriculum Vitae &amp; Resume</span>
+          <h3>Academic &amp; Industry Background</h3>
+          <p>
+            View my career timeline across industry, the Broad Institute, Harvard University,
+            UT Arlington, and SUNY ESF—or download the latest PDF directly.
+          </p>
+        </div>
+        <div class="cv-banner-actions">
+          <a href="/cv/" class="btn btn-primary">View CV Page</a>
+          <a href={SITE.cvPdf} class="btn btn-secondary" target="_blank" rel="noopener">Download CV PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header row-between">
+        <div>
+          <h2>Recent Writing &amp; Notes</h2>
+          <p>Tutorials, computational genomics notes, and reflections from the archive.</p>
+        </div>
+        <a href="/blog/" class="btn btn-secondary">All 55 posts &rarr;</a>
+      </div>
+      <div class="posts-grid">
+        {posts.map((post) => (
+          <a href={`/blog/${post.slug}/`} class="card post-card">
+            <div class="post-meta">{fmtDate(post.data.date)}</div>
+            <h3>{post.data.title}</h3>
+            {post.data.excerpt && <p>{post.data.excerpt}</p>}
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .hero {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 2.5rem;
+    align-items: center;
+    padding: 1.5rem 0 2.75rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hero-media img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+  }
+
+  .hero-body h1 {
+    margin-bottom: 0.45rem;
+  }
+
+  .hero-lead {
+    font-size: 1.12rem;
+    line-height: 1.65;
+    max-width: 62ch;
+    margin-bottom: 1.1rem;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .social-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.15rem;
+    font-size: 0.88rem;
+  }
+
+  .social-link {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .social-link:hover {
+    color: var(--accent);
+  }
+
+  .social-link.placeholder {
+    opacity: 0.65;
+  }
+
+  .section {
+    padding-top: 3rem;
+  }
+
+  .section-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .section-header h2 {
+    margin-top: 0;
+    margin-bottom: 0.35rem;
+  }
+
+  .section-header p {
+    margin: 0;
+  }
+
+  .row-between {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .themes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.15rem;
+  }
+
+  .theme-card h3 {
+    margin: 0.35rem 0 0.5rem;
+  }
+
+  .theme-card p {
+    font-size: 0.94rem;
+    margin: 0;
+  }
+
+  .theme-num {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .cv-banner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+    background: var(--bg-subtle);
+  }
+
+  .cv-banner h3 {
+    margin-top: 0;
+    margin-bottom: 0.35rem;
+  }
+
+  .cv-banner p {
+    margin: 0;
+    max-width: 56ch;
+    font-size: 0.95rem;
+  }
+
+  .cv-banner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.1rem;
+  }
+
+  .post-card {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .post-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .post-meta {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--text-muted);
+  }
+
+  .post-card h3 {
+    margin: 0;
+    font-size: 1.12rem;
+    color: var(--text);
+  }
+
+  .post-card p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  @media (max-width: 720px) {
+    .hero {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .hero-media img {
+      width: 140px;
+      height: 140px;
+    }
+  }
+</style>

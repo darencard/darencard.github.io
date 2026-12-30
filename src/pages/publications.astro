@@ -1,0 +1,372 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ImpactSummary from '../components/ImpactSummary.astro';
+import publications from '../data/publications.json';
+
+const years = Array.from(new Set(publications.map((p) => p.year))).sort((a, b) => b - a);
+const topics = Array.from(new Set(publications.flatMap((p) => p.topics))).sort();
+const firstAuthorCount = publications.filter((p) => p.firstAuthor).length;
+---
+
+<BaseLayout
+  title="Publications"
+  description="Peer-reviewed publications by Daren Card, Ph.D., filterable by year, authorship, and research topic."
+>
+  <div class="container">
+    <header class="page-header">
+      <span class="eyebrow">Publications</span>
+      <h1>Scientific Publications</h1>
+      <p class="page-lead">
+        {publications.length} peer-reviewed articles, reviews, and book chapters
+        ({firstAuthorCount} first-author / co-first-author). Filter by year, authorship, topic, or keyword.
+      </p>
+    </header>
+
+    <ImpactSummary />
+
+    <section class="pub-controls card" aria-label="Filter publications">
+      <div class="controls-top">
+        <input
+          type="search"
+          id="pub-search"
+          class="pub-search"
+          placeholder="Search title, author, journal, or DOI..."
+          aria-label="Search publications"
+        />
+        <label class="toggle-chip">
+          <input type="checkbox" id="pub-first-author" />
+          <span>First / co-first author only</span>
+        </label>
+        <button type="button" id="pub-reset" class="icon-btn">Reset</button>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Year</span>
+        <div class="chip-row" id="year-filters">
+          <button type="button" class="tag active" data-year="all">All</button>
+          {years.map((y) => (
+            <button type="button" class="tag" data-year={String(y)}>{y}</button>
+          ))}
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Topic</span>
+        <div class="chip-row" id="topic-filters">
+          <button type="button" class="tag active" data-topic="all">All</button>
+          {topics.map((t) => (
+            <button type="button" class="tag" data-topic={t}>{t}</button>
+          ))}
+        </div>
+      </div>
+
+      <div class="results-count" id="pub-count">
+        Showing {publications.length} of {publications.length} publications
+      </div>
+    </section>
+
+    <div class="pub-list" id="pub-list">
+      {publications.map((pub) => (
+        <article
+          class="pub-item card"
+          data-year={String(pub.year)}
+          data-first={String(pub.firstAuthor)}
+          data-topics={pub.topics.join('|')}
+          data-search={`${pub.title} ${pub.authors} ${pub.journal} ${pub.doi} ${pub.year}`.toLowerCase()}
+        >
+          <div class="pub-meta">
+            <span class="pub-year">{pub.year}</span>
+            {pub.firstAuthor && <span class="badge-first">First Author</span>}
+            {pub.topics.map((t) => (
+              <span class="tag">{t}</span>
+            ))}
+          </div>
+
+          <h2 class="pub-title">
+            {pub.url ? (
+              <a href={pub.url} target="_blank" rel="noopener" set:html={pub.titleHtml} />
+            ) : (
+              <span set:html={pub.titleHtml} />
+            )}
+          </h2>
+
+          <p class="pub-authors" set:html={pub.authorsHtml} />
+
+          <div class="pub-footer">
+            <span class="pub-venue">
+              <em>{pub.journal}</em>
+              {pub.details ? ` ${pub.details}` : ''}
+            </span>
+            <div class="pub-links">
+              {pub.doi && (
+                <a href={`https://doi.org/${pub.doi}`} target="_blank" rel="noopener" class="pub-link-btn">
+                  DOI
+                </a>
+              )}
+              {pub.pdf && (
+                <a href={pub.pdf} target="_blank" rel="noopener" class="pub-link-btn">
+                  PDF
+                </a>
+              )}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</BaseLayout>
+
+<script is:inline>
+  (function () {
+    var searchInput = document.getElementById('pub-search');
+    var firstCheck = document.getElementById('pub-first-author');
+    var resetBtn = document.getElementById('pub-reset');
+    var countEl = document.getElementById('pub-count');
+    var yearButtons = document.querySelectorAll('#year-filters button');
+    var topicButtons = document.querySelectorAll('#topic-filters button');
+    var items = document.querySelectorAll('.pub-item');
+
+    var selectedYear = 'all';
+    var selectedTopic = 'all';
+
+    function applyFilters() {
+      var q = (searchInput.value || '').trim().toLowerCase();
+      var onlyFirst = firstCheck.checked;
+      var shown = 0;
+
+      items.forEach(function (el) {
+        var matchYear = selectedYear === 'all' || el.dataset.year === selectedYear;
+        var matchFirst = !onlyFirst || el.dataset.first === 'true';
+        var topics = (el.dataset.topics || '').split('|');
+        var matchTopic = selectedTopic === 'all' || topics.indexOf(selectedTopic) !== -1;
+        var matchSearch = !q || (el.dataset.search || '').indexOf(q) !== -1;
+
+        var visible = matchYear && matchFirst && matchTopic && matchSearch;
+        el.style.display = visible ? '' : 'none';
+        if (visible) shown++;
+      });
+
+      countEl.textContent = 'Showing ' + shown + ' of ' + items.length + ' publications';
+    }
+
+    yearButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        yearButtons.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        selectedYear = btn.dataset.year;
+        applyFilters();
+      });
+    });
+
+    topicButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        topicButtons.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        selectedTopic = btn.dataset.topic;
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilters);
+    firstCheck.addEventListener('change', applyFilters);
+
+    resetBtn.addEventListener('click', function () {
+      searchInput.value = '';
+      firstCheck.checked = false;
+      selectedYear = 'all';
+      selectedTopic = 'all';
+      yearButtons.forEach(function (b, i) { b.classList.toggle('active', i === 0); });
+      topicButtons.forEach(function (b, i) { b.classList.toggle('active', i === 0); });
+      applyFilters();
+    });
+  })();
+</script>
+
+<style>
+  .pub-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .controls-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .pub-search {
+    flex: 1 1 260px;
+    height: 38px;
+    padding: 0 0.85rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 0.92rem;
+  }
+
+  .pub-search:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+
+  .toggle-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+    padding: 0.4rem 0.75rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: var(--bg);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.85rem;
+  }
+
+  .filter-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    min-width: 44px;
+  }
+
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .chip-row button {
+    cursor: pointer;
+    font-family: var(--font-body);
+  }
+
+  .results-count {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+    padding-top: 0.65rem;
+  }
+
+  .pub-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+  }
+
+  .pub-item {
+    padding: 1.2rem 1.35rem;
+  }
+
+  .pub-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .pub-year {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-right: 0.25rem;
+  }
+
+  .badge-first {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.14rem 0.5rem;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  .pub-title {
+    font-size: 1.12rem;
+    margin: 0 0 0.4rem;
+    line-height: 1.35;
+  }
+
+  .pub-title a {
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  .pub-title a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+
+  .pub-authors {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin: 0 0 0.65rem;
+  }
+
+  .pub-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    font-size: 0.88rem;
+  }
+
+  .pub-venue {
+    color: var(--text-muted);
+  }
+
+  .pub-links {
+    display: flex;
+    gap: 0.45rem;
+  }
+
+  .pub-link-btn {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.22rem 0.6rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-strong);
+    color: var(--text);
+    background: var(--bg);
+  }
+
+  .pub-link-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .citation-summary {
+    margin-top: 2.5rem;
+    text-align: center;
+  }
+
+  .citation-summary h3 {
+    margin-top: 0;
+  }
+
+  .citation-summary img {
+    margin: 0 auto;
+    border-radius: var(--radius-sm);
+    background: #fff;
+    padding: 0.5rem;
+  }
+</style>

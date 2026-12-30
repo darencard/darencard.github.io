@@ -1,0 +1,871 @@
+[
+  {
+    "id": "2025-1",
+    "year": 2025,
+    "authors": "Miles, Lindsay S., Brian Verrelli, Richard Adams, Daren C. Card, Ond\u0159ej Balvin, Todd A. Castoe, & Warren Booth",
+    "authorsHtml": "Miles, Lindsay S., Brian Verrelli, Richard Adams, <strong>Daren C. Card</strong>, Ond\u0159ej Balvin, Todd A. Castoe, & Warren Booth",
+    "title": "Were bed bugs the first urban pest insect? Genome-wide patterns of bed bug demography mirror global human expansion",
+    "titleHtml": "Were bed bugs the first urban pest insect? Genome-wide patterns of bed bug demography mirror global human expansion",
+    "journal": "Biology Letters",
+    "details": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "firstAuthor": false,
+    "topics": [
+      "Phylogenomics",
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2024-2",
+    "year": 2024,
+    "authors": "Miles, Lindsay S., Richard Adams, Yannick Z. Francioli, Daren C. Card, Todd A. Castoe, & Warren Booth",
+    "authorsHtml": "Miles, Lindsay S., Richard Adams, Yannick Z. Francioli, <strong>Daren C. Card</strong>, Todd A. Castoe, & Warren Booth",
+    "title": "A chromosome-level reference genome for the common bed bug, Cimex lectularius, with identification of sex chromosomes",
+    "titleHtml": "A chromosome-level reference genome for the common bed bug, <em>Cimex lectularius</em>, with identification of sex chromosomes",
+    "journal": "Journal of Heredity",
+    "details": "",
+    "doi": "10.1093/jhered/esae071",
+    "url": "https://doi.org/10.1093/jhered/esae071",
+    "pdf": "",
+    "firstAuthor": false,
+    "topics": [
+      "Sex Chromosomes",
+      "Repeats & Structure",
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2023-3",
+    "year": 2023,
+    "authors": "Farleigh, Keaka, Alfredo Ascanio, Mackenzie E. Farleigh, Drew R. Schield, Daren C. Card, Manuel Leal, Todd A. Castoe, Tereza Jezkova, & Javier A. Rodriguez-Robles",
+    "authorsHtml": "Farleigh, Keaka, Alfredo Ascanio, Mackenzie E. Farleigh, Drew R. Schield, <strong>Daren C. Card</strong>, Manuel Leal, Todd A. Castoe, Tereza Jezkova, & Javier A. Rodriguez-Robles",
+    "title": "Signals of differential introgression in the genome of natural hybrids of Caribbean anoles",
+    "titleHtml": "Signals of differential introgression in the genome of natural hybrids of Caribbean anoles",
+    "journal": "Molecular Ecology",
+    "details": "32(22): 6000-6017",
+    "doi": "10.1111/mec.17170",
+    "url": "https://doi.org/10.1111/mec.17170",
+    "pdf": "",
+    "firstAuthor": false,
+    "topics": [
+      "Adaptation & Convergence"
+    ]
+  },
+  {
+    "id": "2023-4",
+    "year": 2023,
+    "authors": "Card, Daren C., W. Bryan Jennings, and Scott V. Edwards",
+    "authorsHtml": "<strong>Card, Daren C.</strong>, W. Bryan Jennings, and Scott V. Edwards",
+    "title": "Genome evolution and the future of phylogenomics of non-avian reptiles",
+    "titleHtml": "Genome evolution and the future of phylogenomics of non-avian reptiles",
+    "journal": "Animals",
+    "details": "13(3): 471",
+    "doi": "10.3390/ani13030471",
+    "url": "https://doi.org/10.3390/ani13030471",
+    "pdf": "/assets/pdfs/CardDC_2023_Genome_Evolution_and_the_Future_of_Phylogenomics_of_Non-Avian_Reptiles.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Reptile Genomics",
+      "Phylogenomics"
+    ]
+  },
+  {
+    "id": "2022-5",
+    "year": 2022,
+    "authors": "Card, Daren C., Andrew G. Van Camp, Trenten Santonastaso, Michael I. Jensen-Seaman, Nicola M. Anthony, and Scott V. Edwards",
+    "authorsHtml": "<strong>Card, Daren C.</strong>, Andrew G. Van Camp, Trenten Santonastaso, Michael I. Jensen-Seaman, Nicola M. Anthony, and Scott V. Edwards",
+    "title": "Structure and evolution of the squamate major histocompatibility complex as revealed by two Anolis lizard genomes",
+    "titleHtml": "Structure and evolution of the squamate major histocompatibility complex as revealed by two <em>Anolis</em> lizard genomes",
+    "journal": "Frontiers in Genetics",
+    "details": "13: 979746",
+    "doi": "10.3389/fgene.2022.979746",
+    "url": "https://doi.org/10.3389/fgene.2022.979746",
+    "pdf": "/assets/pdfs/CardDC_2022_Structure_and_evolution_of_the_squamate_major_histocompatibility_complex_as.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Reptile Genomics",
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2022-6",
+    "year": 2022,
+    "authors": "Schield, Drew R., Blair W. Perry, Daren C. Card, Giulia I.M. Pasquesi, Aundrea K. Westfall, Stephen P. Mackessy, and Todd A. Castoe",
+    "authorsHtml": "Schield, Drew R., Blair W. Perry, <strong>Daren C. Card</strong>, Giulia I.M. Pasquesi, Aundrea K. Westfall, Stephen P. Mackessy, and Todd A. Castoe",
+    "title": "The rattlesnake W chromosome: A GC-rich retroelement refugium with retained gene function across ancient evolutionary strata",
+    "titleHtml": "The rattlesnake W chromosome: A GC-rich retroelement refugium with retained gene function across ancient evolutionary strata",
+    "journal": "Genome Biology & Evolution",
+    "details": "14(9): evac116",
+    "doi": "10.1093/gbe/evac116",
+    "url": "https://doi.org/10.1093/gbe/evac116",
+    "pdf": "/assets/pdfs/SchieldDS_2022_Genome_Biology_and_Evolution_The_Rattlesnake_W_Chromosome.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Sex Chromosomes"
+    ]
+  },
+  {
+    "id": "2022-7",
+    "year": 2022,
+    "authors": "Koochekian, Nazila, Alfredo Ascanio, Keaka Farleigh, Daren C. Card, Drew R. Schield, Todd A. Castoe, and Tereza Jezkova",
+    "authorsHtml": "Koochekian, Nazila, Alfredo Ascanio, Keaka Farleigh, <strong>Daren C. Card</strong>, Drew R. Schield, Todd A. Castoe, and Tereza Jezkova",
+    "title": "A chromosome-level genome assembly and annotation of the Desert Horned Lizard, Phrynosoma platyrhinos, provides insight into chromosomal rearrangements among reptiles",
+    "titleHtml": "A chromosome-level genome assembly and annotation of the Desert Horned Lizard, <em>Phrynosoma platyrhinos</em>, provides insight into chromosomal rearrangements among reptiles",
+    "journal": "GigaScience",
+    "details": "11: giab098",
+    "doi": "10.1093/gigascience/giab098",
+    "url": "https://doi.org/10.1093/gigascience/giab098",
+    "pdf": "/assets/pdfs/KoochekianNK_2022_GigaScience_A_chromosome-level_genome_assembly_and_annotation_of_the_desert_horned_lizard,.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Repeats & Structure"
+    ]
+  },
+  {
+    "id": "2021-8",
+    "year": 2021,
+    "authors": "Card, Daren C., Freek J. Vonk, Sterrin Smalbrugge, Nicholas R. Casewell, Wolfgang W\u00fcster, Todd A. Castoe, Gordon W. Schuett, and Warren Booth",
+    "authorsHtml": "<strong>Card, Daren C.</strong>, Freek J. Vonk, Sterrin Smalbrugge, Nicholas R. Casewell, Wolfgang W\u00fcster, Todd A. Castoe, Gordon W. Schuett, and Warren Booth",
+    "title": "Genome-Wide Data Implicate Terminal Fusion Automixis in King Cobra Facultative Parthenogenesis",
+    "titleHtml": "Genome-Wide Data Implicate Terminal Fusion Automixis in King Cobra Facultative Parthenogenesis",
+    "journal": "Scientific Reports",
+    "details": "11 (1): 7271",
+    "doi": "10.1038/s41598-021-86373-1",
+    "url": "https://doi.org/10.1038/s41598-021-86373-1",
+    "pdf": "/assets/pdfs/CardDC_2021_Genome-wide_data_implicate_terminal_fusion_automixis_in_king_cobra_facultative.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Sex Chromosomes"
+    ]
+  },
+  {
+    "id": "2021-9",
+    "year": 2021,
+    "authors": "Card, Daren C., Beth Shapiro, Gonzalo Giribet, Craig Moritz, and Scott V. Edwards",
+    "authorsHtml": "<strong>Card, Daren C.</strong>, Beth Shapiro, Gonzalo Giribet, Craig Moritz, and Scott V. Edwards",
+    "title": "Museum Genomics",
+    "titleHtml": "Museum Genomics",
+    "journal": "Annual Review of Genetics",
+    "details": "55 (1)",
+    "doi": "10.1146/annurev-genet-071719-020506",
+    "url": "https://doi.org/10.1146/annurev-genet-071719-020506",
+    "pdf": "/assets/pdfs/CardDC_2021_Museum_genomics.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Museum Genomics"
+    ]
+  },
+  {
+    "id": "2021-10",
+    "year": 2021,
+    "authors": "Farleigh, Keaka, Sarah A. Vladimirova, Christopher Blair, Jason T. Bracken, Nazila Koochekian, Drew R. Schield, Daren C. Card, Nicholas Finger, Jonathan Henault, Adam D. Leach\u00e9, Todd A. Castoe, and Tereza Jezkova",
+    "authorsHtml": "Farleigh, Keaka, Sarah A. Vladimirova, Christopher Blair, Jason T. Bracken, Nazila Koochekian, Drew R. Schield, <strong>Daren C. Card</strong>, Nicholas Finger, Jonathan Henault, Adam D. Leach\u00e9, Todd A. Castoe, and Tereza Jezkova",
+    "title": "The Effects of Climate and Demographic History in Shaping Genomic Variation Across Populations of the Desert Horned Lizard (Phrynosoma Platyrhinos)",
+    "titleHtml": "The Effects of Climate and Demographic History in Shaping Genomic Variation Across Populations of the Desert Horned Lizard (Phrynosoma Platyrhinos)",
+    "journal": "Molecular Ecology",
+    "details": "30 (18): 4481\u201396",
+    "doi": "10.1111/mec.16070",
+    "url": "https://doi.org/10.1111/mec.16070",
+    "pdf": "/assets/pdfs/FarleighKF_2021_The_effects_of_climate_and_demographic_history_in_shaping_genomic_variation.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Phylogenomics"
+    ]
+  },
+  {
+    "id": "2020-11",
+    "year": 2020,
+    "authors": "Kazi, Misha I., Blair W. Perry, Daren C. Card, Richard D. Schargel, Hana B. Ali, Victor C. Obuekwe, Madhab Sapkota, Katie N. Kang, Mark W. Pellegrino, David E. Greenberg, Todd A. Castoe, and Joseph M. Boll",
+    "authorsHtml": "Kazi, Misha I., Blair W. Perry, <strong>Daren C. Card</strong>, Richard D. Schargel, Hana B. Ali, Victor C. Obuekwe, Madhab Sapkota, Katie N. Kang, Mark W. Pellegrino, David E. Greenberg, Todd A. Castoe, and Joseph M. Boll",
+    "title": "Discovery and Characterization of New Delhi Metallo-\u03b2-Lactamase-1 Inhibitor Peptides That Potentiate Meropenem-Dependent Killing of Carbapenemase-Producing Enterobacteriaceae",
+    "titleHtml": "Discovery and Characterization of New Delhi Metallo-\u03b2-Lactamase-1 Inhibitor Peptides That Potentiate Meropenem-Dependent Killing of Carbapenemase-Producing Enterobacteriaceae",
+    "journal": "Journal of Antimicrobial Chemotherapy",
+    "details": "",
+    "doi": "10.1093/jac/dkaa242",
+    "url": "https://doi.org/10.1093/jac/dkaa242",
+    "pdf": "/assets/pdfs/KaziMK_J_Antimicrob_Chemother_Discovery_and_characterization_of_New_Delhi_metallo-\u03b2-lactamase-1_inhibitor.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2019-12",
+    "year": 2019,
+    "authors": "Casewell, Nicholas R., Daniel Petras, Daren C. Card, Vivek Suranse, Alexis M. Mychajliw, David Richards, Ivan Koludarov, Laura-Oana Albulescu, Julien Slagboom, Benjamin-Florian Hempel, Neville M. Ngum, Rosalind J. Kennerley, Jorge L. Brocca, Gareth Whiteley, Robert A. Harrison, Fiona M. S. Bolton, Jordan Debono, Freek J. Vonk, Jessica Alf\u00f6ldi, Jeremy Johnson, Elinor K. Karlsson, Kerstin Lindblad-Toh, Ian R. Mellor, Roderich D. S\u00fcssmuth, Bryan G. Fry, Sanjaya Kuruppu, Wayne C. Hodgson, Jeroen Kool, Todd A. Castoe, Ian Barnes, Kartik Sunagar, Eivind A. B. Undheim, and Samuel T. Turvey",
+    "authorsHtml": "Casewell, Nicholas R., Daniel Petras, <strong>Daren C. Card</strong>, Vivek Suranse, Alexis M. Mychajliw, David Richards, Ivan Koludarov, Laura-Oana Albulescu, Julien Slagboom, Benjamin-Florian Hempel, Neville M. Ngum, Rosalind J. Kennerley, Jorge L. Brocca, Gareth Whiteley, Robert A. Harrison, Fiona M. S. Bolton, Jordan Debono, Freek J. Vonk, Jessica Alf\u00f6ldi, Jeremy Johnson, Elinor K. Karlsson, Kerstin Lindblad-Toh, Ian R. Mellor, Roderich D. S\u00fcssmuth, Bryan G. Fry, Sanjaya Kuruppu, Wayne C. Hodgson, Jeroen Kool, Todd A. Castoe, Ian Barnes, Kartik Sunagar, Eivind A. B. Undheim, and Samuel T. Turvey",
+    "title": "Solenodon Genome Reveals Convergent Evolution of Venom in Eulipotyphlan Mammals",
+    "titleHtml": "Solenodon Genome Reveals Convergent Evolution of Venom in Eulipotyphlan Mammals",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "details": "116 (51): 25745\u201355",
+    "doi": "10.1073/pnas.1906117116",
+    "url": "https://doi.org/10.1073/pnas.1906117116",
+    "pdf": "/assets/pdfs/CasewellNC_2019_PNAS_Solenodon_genome_reveals_convergent_evolution_of_venom_in_eulipotyphlan_mammals2.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Adaptation & Convergence",
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2019-13",
+    "year": 2019,
+    "authors": "Card, Daren C., Richard H. Adams, Drew R. Schield, Blair W. Perry, Andrew B. Corbin, Giulia I. M. Pasquesi, Kristopher Row, Melissa J. Van Kleeck, Juan M. Daza, Warren Booth, Chad E. Montgomery, Scott M. Boback, and Todd A. Castoe",
+    "authorsHtml": "<strong>Card, Daren C.</strong>, Richard H. Adams, Drew R. Schield, Blair W. Perry, Andrew B. Corbin, Giulia I. M. Pasquesi, Kristopher Row, Melissa J. Van Kleeck, Juan M. Daza, Warren Booth, Chad E. Montgomery, Scott M. Boback, and Todd A. Castoe",
+    "title": "Genomic Basis of Convergent Island Phenotypes in Boa Constrictors",
+    "titleHtml": "Genomic Basis of Convergent Island Phenotypes in Boa Constrictors",
+    "journal": "Genome Biology and Evolution",
+    "details": "11 (11): 3123\u201343",
+    "doi": "10.1093/gbe/evz226",
+    "url": "https://doi.org/10.1093/gbe/evz226",
+    "pdf": "/assets/pdfs/CardDC_2019_Genome_Biol_Evol_Genomic_Basis_of_Convergent_Island_Phenotypes_in_Boa_Constrictors.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Reptile Genomics",
+      "Adaptation & Convergence"
+    ]
+  },
+  {
+    "id": "2019-14",
+    "year": 2019,
+    "authors": "Schield, Drew R., Blair W. Perry, Richard H. Adams, Daren C. Card, Tereza Jezkova, Giulia I. M. Pasquesi, Zachary L. Nikolakis, Kristopher Row, Jesse M. Meik, Cara F. Smith, Stephen P. Mackessy, and Todd A. Castoe",
+    "authorsHtml": "Schield, Drew R., Blair W. Perry, Richard H. Adams, <strong>Daren C. Card</strong>, Tereza Jezkova, Giulia I. M. Pasquesi, Zachary L. Nikolakis, Kristopher Row, Jesse M. Meik, Cara F. Smith, Stephen P. Mackessy, and Todd A. Castoe",
+    "title": "Allopatric Divergence and Secondary Contact with Gene Flow: A Recurring Theme in Rattlesnake Speciation",
+    "titleHtml": "Allopatric Divergence and Secondary Contact with Gene Flow: A Recurring Theme in Rattlesnake Speciation",
+    "journal": "Biological Journal of the Linnean Society",
+    "details": "128 (1): 149\u201369",
+    "doi": "10.1093/biolinnean/blz077",
+    "url": "https://doi.org/10.1093/biolinnean/blz077",
+    "pdf": "/assets/pdfs/SchieldDS_2019_Biol_J_Linn_Soc_Allopatric_divergence_and_secondary_contact_with_gene_flow_-_a_recurring_theme.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Adaptation & Convergence",
+      "Phylogenomics"
+    ]
+  },
+  {
+    "id": "2019-15",
+    "year": 2019,
+    "authors": "Lamichhaney, Sangeet, Daren C. Card, Phil Grayson, Jo\u00e3o F. R. Tonini, Gustavo A. Bravo, Kathrin N\u00e4pflin, Flavia Termignoni-Garcia, Christopher Torres, Frank Burbrink, Julia A. Clarke, Timothy B. Sackton, and Scott V. Edwards",
+    "authorsHtml": "Lamichhaney, Sangeet, <strong>Daren C. Card</strong>, Phil Grayson, Jo\u00e3o F. R. Tonini, Gustavo A. Bravo, Kathrin N\u00e4pflin, Flavia Termignoni-Garcia, Christopher Torres, Frank Burbrink, Julia A. Clarke, Timothy B. Sackton, and Scott V. Edwards",
+    "title": "Integrating Natural History Collections and Comparative Genomics to Study the Genetic Architecture of Convergent Evolution",
+    "titleHtml": "Integrating Natural History Collections and Comparative Genomics to Study the Genetic Architecture of Convergent Evolution",
+    "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+    "details": "374 (1777): 20180248",
+    "doi": "10.1098/rstb.2018.0248",
+    "url": "https://doi.org/10.1098/rstb.2018.0248",
+    "pdf": "/assets/pdfs/LamichhaneySL_2019_Philosophical_Transactions_of_the_Royal_Society_B_Biological_Sciences_Integrating_natural_history_collections_and_comparative_genomics_to_study_the_genetic_architecture_of_convergent_evolution.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Adaptation & Convergence",
+      "Museum Genomics"
+    ]
+  },
+  {
+    "id": "2019-16",
+    "year": 2019,
+    "authors": "Perry, Blair W., Audra L. Andrew, Abu Hena Mostafa Kamal, Daren C. Card, Drew R. Schield, Giulia I. M. Pasquesi, Mark W. Pellegrino, Stephen P. Mackessy, Saiful M. Chowdhury, Stephen M. Secor, and Todd A. Castoe",
+    "authorsHtml": "Perry, Blair W., Audra L. Andrew, Abu Hena Mostafa Kamal, <strong>Daren C. Card</strong>, Drew R. Schield, Giulia I. M. Pasquesi, Mark W. Pellegrino, Stephen P. Mackessy, Saiful M. Chowdhury, Stephen M. Secor, and Todd A. Castoe",
+    "title": "Multi-Species Comparisons of Snakes Identify Coordinated Signalling Networks Underlying Post-Feeding Intestinal Regeneration",
+    "titleHtml": "Multi-Species Comparisons of Snakes Identify Coordinated Signalling Networks Underlying Post-Feeding Intestinal Regeneration",
+    "journal": "Proceedings of the Royal Society B: Biological Sciences",
+    "details": "286 (1906): 20190910",
+    "doi": "10.1098/rspb.2019.0910",
+    "url": "https://doi.org/10.1098/rspb.2019.0910",
+    "pdf": "/assets/pdfs/PerryBP_2019_Proceedings_of_the_Royal_Society_B_Biological_Sciences_Multi-species_comparisons_of_snakes_identify_coordinated_signalling_networks_underlying_post-feeding_intestinal_regeneration.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics"
+    ]
+  },
+  {
+    "id": "2019-17",
+    "year": 2019,
+    "authors": "Schield, Drew R., Daren C. Card, Nicole R. Hales, Blair W. Perry, Giulia M. Pasquesi, Heath Blackmon, Richard H. Adams, Andrew B. Corbin, Cara F. Smith, Balan Ramesh, Jeffery P. Demuth, Esther Betr\u00e1n, Marc Tollis, Jesse M. Meik, Stephen P. Mackessy, and Todd A. Castoe",
+    "authorsHtml": "Schield, Drew R., <strong>Daren C. Card</strong>, Nicole R. Hales, Blair W. Perry, Giulia M. Pasquesi, Heath Blackmon, Richard H. Adams, Andrew B. Corbin, Cara F. Smith, Balan Ramesh, Jeffery P. Demuth, Esther Betr\u00e1n, Marc Tollis, Jesse M. Meik, Stephen P. Mackessy, and Todd A. Castoe",
+    "title": "The Origins and Evolution of Chromosomes, Dosage Compensation, and Mechanisms Underlying Venom Regulation in Snakes",
+    "titleHtml": "The Origins and Evolution of Chromosomes, Dosage Compensation, and Mechanisms Underlying Venom Regulation in Snakes",
+    "journal": "Genome Research",
+    "details": "29 (4): 590\u2013601",
+    "doi": "10.1101/gr.240952.118",
+    "url": "https://doi.org/10.1101/gr.240952.118",
+    "pdf": "/assets/pdfs/SchieldDS_2019_Genome_Res._The_origins_and_evolution_of_chromosomes,_dosage_compensation,_and_mechanisms_underlying_venom_regulation_in_snakes.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Sex Chromosomes",
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2019-18",
+    "year": 2019,
+    "authors": "Pinto, Brendan J., Daren C. Card, Todd A. Castoe, Raul E. Diaz, Stuart V. Nielsen, Paul A. Trainor, and Tony Gamble",
+    "authorsHtml": "Pinto, Brendan J., <strong>Daren C. Card</strong>, Todd A. Castoe, Raul E. Diaz, Stuart V. Nielsen, Paul A. Trainor, and Tony Gamble",
+    "title": "The Transcriptome of the Veiled Chameleon (Chamaeleo Calyptratus): A Resource for Studying the Evolution and Development of Vertebrates",
+    "titleHtml": "The Transcriptome of the Veiled Chameleon (Chamaeleo Calyptratus): A Resource for Studying the Evolution and Development of Vertebrates",
+    "journal": "Developmental Dynamics",
+    "details": "248 (8): 702\u20138",
+    "doi": "10.1002/dvdy.20",
+    "url": "https://doi.org/10.1002/dvdy.20",
+    "pdf": "/assets/pdfs/PintoBP_2019_Developmental_Dynamics_The_transcriptome_of_the_veiled_chameleon_(Chamaeleo_calyptratus",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics"
+    ]
+  },
+  {
+    "id": "2018-19",
+    "year": 2018,
+    "authors": "Adams, Richard H., Drew R. Schield, Daren C. Card, and Todd A. Castoe",
+    "authorsHtml": "Adams, Richard H., Drew R. Schield, <strong>Daren C. Card</strong>, and Todd A. Castoe",
+    "title": "Assessing the Impacts of Positive Selection on Coalescent-Based Species Tree Estimation and Species Delimitation",
+    "titleHtml": "Assessing the Impacts of Positive Selection on Coalescent-Based Species Tree Estimation and Species Delimitation",
+    "journal": "Systematic Biology",
+    "details": "67 (6): 1076\u201390",
+    "doi": "10.1093/sysbio/syy034",
+    "url": "https://doi.org/10.1093/sysbio/syy034",
+    "pdf": "/assets/pdfs/AdamsRA_2018_Syst_Biol_Assessing_the_Impacts_of_Positive_Selection_on_Coalescent-Based_Species_Tree_Estimation_and_Species_Delimitation.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Adaptation & Convergence",
+      "Phylogenomics"
+    ]
+  },
+  {
+    "id": "2018-20",
+    "year": 2018,
+    "authors": "Schield, Drew R., Richard H. Adams, Daren C. Card, Andrew B. Corbin, Tereza Jezkova, Nicole R. Hales, Jesse M. Meik, Blair W. Perry, Carol L. Spencer, Lydia L. Smith, Gustavo Campillo Garc\u00eda, Nassima M. Bouzid, Jason L. Strickland, Christopher L. Parkinson, Miguel Borja, Gamaliel Casta\u00f1eda-Gayt\u00e1n, Robert W. Bryson, Oscar A. Flores-Villela, Stephen P. Mackessy, and Todd A. Castoe",
+    "authorsHtml": "Schield, Drew R., Richard H. Adams, <strong>Daren C. Card</strong>, Andrew B. Corbin, Tereza Jezkova, Nicole R. Hales, Jesse M. Meik, Blair W. Perry, Carol L. Spencer, Lydia L. Smith, Gustavo Campillo Garc\u00eda, Nassima M. Bouzid, Jason L. Strickland, Christopher L. Parkinson, Miguel Borja, Gamaliel Casta\u00f1eda-Gayt\u00e1n, Robert W. Bryson, Oscar A. Flores-Villela, Stephen P. Mackessy, and Todd A. Castoe",
+    "title": "Cryptic Genetic Diversity, Population Structure, and Gene Flow in the Mojave Rattlesnake (Crotalus Scutulatus)",
+    "titleHtml": "Cryptic Genetic Diversity, Population Structure, and Gene Flow in the Mojave Rattlesnake (Crotalus Scutulatus)",
+    "journal": "Molecular Phylogenetics and Evolution",
+    "details": "127 (October): 669\u201381",
+    "doi": "10.1016/j.ympev.2018.06.013",
+    "url": "https://doi.org/10.1016/j.ympev.2018.06.013",
+    "pdf": "/assets/pdfs/SchieldDS_2018_Molecular_Phylogenetics_and_Evolution_Cryptic_genetic_diversity,_population_structure,_and_gene_flow_in_the_Mojave_rattlesnake_(Crotalus_scutulatus",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Phylogenomics"
+    ]
+  },
+  {
+    "id": "2018-21",
+    "year": 2018,
+    "authors": "Card, Daren C., Blair W. Perry, Richard H. Adams, Drew R. Schield, Acacia S. Young, Audra L. Andrew, Tereza Jezkova, Giulia I.M. Pasquesi, Nicole R. Hales, Matthew R. Walsh, Michael R. Rochford, Frank J. Mazzotti, Kristen M. Hart, Margaret E. Hunter, and Todd A. Castoe",
+    "authorsHtml": "<strong>Card, Daren C.</strong>, Blair W. Perry, Richard H. Adams, Drew R. Schield, Acacia S. Young, Audra L. Andrew, Tereza Jezkova, Giulia I.M. Pasquesi, Nicole R. Hales, Matthew R. Walsh, Michael R. Rochford, Frank J. Mazzotti, Kristen M. Hart, Margaret E. Hunter, and Todd A. Castoe",
+    "title": "Novel Ecological and Climatic Conditions Drive Rapid Adaptation in Invasive Florida Burmese Pythons",
+    "titleHtml": "Novel Ecological and Climatic Conditions Drive Rapid Adaptation in Invasive Florida Burmese Pythons",
+    "journal": "Molecular Ecology",
+    "details": "27 (23): 4744\u201357",
+    "doi": "10.1111/mec.14885",
+    "url": "https://doi.org/10.1111/mec.14885",
+    "pdf": "/assets/pdfs/CardDC_2018_Molecular_Ecology_Novel_ecological_and_climatic_conditions_drive_rapid_adaptation_in_invasive_Florida_Burmese_pythons.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Reptile Genomics",
+      "Adaptation & Convergence"
+    ]
+  },
+  {
+    "id": "2018-22",
+    "year": 2018,
+    "authors": "Perry, Blair W.\u2020/Daren C. Card\u2020/Joel W. McGlothlin\u2020 [\u2020 authors contributed equally], Giulia I. M. Pasquesi, Richard H. Adams, Drew R. Schield, Nicole R. Hales, Andrew B. Corbin, Jeffery P. Demuth, Federico G. Hoffmann, Michael W. Vandewege, Ryan K. Schott, Nihar Bhattacharyya, Belinda S. W. Chang, Nicholas R. Casewell, Gareth Whiteley, Jacobo Reyes-Velasco, Stephen P. Mackessy, Tony Gamble, Kenneth B. Storey, Kyle K. Biggar, Courtney N. Passow, Chih-Horng Kuo, Suzanne E. McGaugh, Anne M. Bronikowski, A. P. Jason de Koning, Scott V. Edwards, Michael E. Pfrender, Patrick Minx, Edmund D. Brodie, Edmund D. Brodie, Wesley C. Warren, and Todd A. Castoe",
+    "authorsHtml": "Perry, Blair W.\u2020/<strong>Daren C. Card\u2020</strong>/Joel W. McGlothlin\u2020 [\u2020 authors contributed equally], Giulia I. M. Pasquesi, Richard H. Adams, Drew R. Schield, Nicole R. Hales, Andrew B. Corbin, Jeffery P. Demuth, Federico G. Hoffmann, Michael W. Vandewege, Ryan K. Schott, Nihar Bhattacharyya, Belinda S. W. Chang, Nicholas R. Casewell, Gareth Whiteley, Jacobo Reyes-Velasco, Stephen P. Mackessy, Tony Gamble, Kenneth B. Storey, Kyle K. Biggar, Courtney N. Passow, Chih-Horng Kuo, Suzanne E. McGaugh, Anne M. Bronikowski, A. P. Jason de Koning, Scott V. Edwards, Michael E. Pfrender, Patrick Minx, Edmund D. Brodie, Edmund D. Brodie, Wesley C. Warren, and Todd A. Castoe",
+    "title": "Molecular Adaptations for Sensing and Securing Prey and Insight into Amniote Genome Diversity from the Garter Snake Genome",
+    "titleHtml": "Molecular Adaptations for Sensing and Securing Prey and Insight into Amniote Genome Diversity from the Garter Snake Genome",
+    "journal": "Genome Biology and Evolution",
+    "details": "10 (8): 2110\u201329",
+    "doi": "10.1093/gbe/evy157",
+    "url": "https://doi.org/10.1093/gbe/evy157",
+    "pdf": "/assets/pdfs/PerryBP_2018_Genome_Biol_Evol_Molecular_Adaptations_for_Sensing_and_Securing_Prey_and_Insight_into_Amniote_Genome_Diversity_from_the_Garter_Snake_Genome.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Reptile Genomics",
+      "Adaptation & Convergence"
+    ]
+  },
+  {
+    "id": "2018-23",
+    "year": 2018,
+    "authors": "Pasquesi, Giulia I. M., Richard H. Adams, Daren C. Card, Drew R. Schield, Andrew B. Corbin, Blair W. Perry, Jacobo Reyes-Velasco, Robert P. Ruggiero, Michael W. Vandewege, Jonathan A. Shortt, and Todd A. Castoe",
+    "authorsHtml": "Pasquesi, Giulia I. M., Richard H. Adams, <strong>Daren C. Card</strong>, Drew R. Schield, Andrew B. Corbin, Blair W. Perry, Jacobo Reyes-Velasco, Robert P. Ruggiero, Michael W. Vandewege, Jonathan A. Shortt, and Todd A. Castoe",
+    "title": "Squamate Reptiles Challenge Paradigms of Genomic Repeat Element Evolution Set by Birds and Mammals",
+    "titleHtml": "Squamate Reptiles Challenge Paradigms of Genomic Repeat Element Evolution Set by Birds and Mammals",
+    "journal": "Nature Communications",
+    "details": "9 (1): 2774",
+    "doi": "10.1038/s41467-018-05279-1",
+    "url": "https://doi.org/10.1038/s41467-018-05279-1",
+    "pdf": "/assets/pdfs/PasquesiGP_2018_Nature_Communications_Squamate_reptiles_challenge_paradigms_of_genomic_repeat_element_evolution_set_by_birds_and_mammals.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Repeats & Structure"
+    ]
+  },
+  {
+    "id": "2018-24",
+    "year": 2018,
+    "authors": "Schott, Ryan K., Alexander Van Nynatten, Daren C. Card, Todd A. Castoe, and Belinda S. W. Chang",
+    "authorsHtml": "Schott, Ryan K., Alexander Van Nynatten, <strong>Daren C. Card</strong>, Todd A. Castoe, and Belinda S. W. Chang",
+    "title": "Shifts in Selective Pressures on Snake Phototransduction Genes Associated with Photoreceptor Transmutation and Dim-Light Ancestry",
+    "titleHtml": "Shifts in Selective Pressures on Snake Phototransduction Genes Associated with Photoreceptor Transmutation and Dim-Light Ancestry",
+    "journal": "Molecular Biology and Evolution",
+    "details": "35 (6): 1376\u201389",
+    "doi": "10.1093/molbev/msy025",
+    "url": "https://doi.org/10.1093/molbev/msy025",
+    "pdf": "/assets/pdfs/SchottRS_2018_Mol_Biol_Evol_Shifts_in_Selective_Pressures_on_Snake_Phototransduction_Genes_Associated_with_Photoreceptor_Transmutation_and_Dim-Light_Ancestry.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics"
+    ]
+  },
+  {
+    "id": "2018-25",
+    "year": 2018,
+    "authors": "Card, Daren C., Drew R. Schield, and Todd A. Castoe",
+    "authorsHtml": "<strong>Card, Daren C.</strong>, Drew R. Schield, and Todd A. Castoe",
+    "title": "Plasticity and Local Adaptation Explain Lizard Cold Tolerance",
+    "titleHtml": "Plasticity and Local Adaptation Explain Lizard Cold Tolerance",
+    "journal": "Molecular Ecology",
+    "details": "27 (9): 2173\u20135",
+    "doi": "10.1111/mec.14575",
+    "url": "https://doi.org/10.1111/mec.14575",
+    "pdf": "/assets/pdfs/CardDC_2018_Molecular_Ecology_Plasticity_and_local_adaptation_explain_lizard_cold_tolerance.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Reptile Genomics",
+      "Adaptation & Convergence"
+    ]
+  },
+  {
+    "id": "2018-26",
+    "year": 2018,
+    "authors": "Adams, Richard H., Drew R. Schield, Daren C. Card, Andrew Corbin, and Todd A. Castoe",
+    "authorsHtml": "Adams, Richard H., Drew R. Schield, <strong>Daren C. Card</strong>, Andrew Corbin, and Todd A. Castoe",
+    "title": "ThetaMater: Bayesian Estimation of Population Size Parameter \u03b8 from Genomic Data",
+    "titleHtml": "ThetaMater: Bayesian Estimation of Population Size Parameter \u03b8 from Genomic Data",
+    "journal": "Bioinformatics",
+    "details": "34 (6): 1072\u20133",
+    "doi": "10.1093/bioinformatics/btx733",
+    "url": "https://doi.org/10.1093/bioinformatics/btx733",
+    "pdf": "/assets/pdfs/AdamsRA_2018_Bioinformatics_ThetaMater_-_Bayesian_estimation_of_population_size_parameter_\u03b8_from_genomic_data.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Methods & Software"
+    ]
+  },
+  {
+    "id": "2017-27",
+    "year": 2017,
+    "authors": "Hales, Nicole R., Drew R. Schield, Audra L. Andrew, Daren C. Card, Matthew R. Walsh, and Todd A. Castoe",
+    "authorsHtml": "Hales, Nicole R., Drew R. Schield, Audra L. Andrew, <strong>Daren C. Card</strong>, Matthew R. Walsh, and Todd A. Castoe",
+    "title": "Contrasting Gene Expression Programs Correspond with Predator-Induced Phenotypic Plasticity Within and Across Generations in Daphnia",
+    "titleHtml": "Contrasting Gene Expression Programs Correspond with Predator-Induced Phenotypic Plasticity Within and Across Generations in Daphnia",
+    "journal": "Molecular Ecology",
+    "details": "26 (19): 5003\u201315",
+    "doi": "10.1111/mec.14213",
+    "url": "https://doi.org/10.1111/mec.14213",
+    "pdf": "/assets/pdfs/HalesNH_2017_Mol_Ecol_Contrasting_gene_expression_programs_correspond_with_predator-induced_phenotypic_plasticity_within_and_across_generations_in_Daphnia.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Adaptation & Convergence"
+    ]
+  },
+  {
+    "id": "2017-28",
+    "year": 2017,
+    "authors": "Gamble, Tony, Todd A. Castoe, Stuart V. Nielsen, Jaison L. Banks, Daren C. Card, Drew R. Schield, Gordon W. Schuett, and Warren Booth",
+    "authorsHtml": "Gamble, Tony, Todd A. Castoe, Stuart V. Nielsen, Jaison L. Banks, <strong>Daren C. Card</strong>, Drew R. Schield, Gordon W. Schuett, and Warren Booth",
+    "title": "The Discovery of XY Sex Chromosomes in a Boa and Python",
+    "titleHtml": "The Discovery of XY Sex Chromosomes in a Boa and Python",
+    "journal": "Current Biology",
+    "details": "27 (14): 2148\u201353",
+    "doi": "10.1016/j.cub.2017.06.010",
+    "url": "https://doi.org/10.1016/j.cub.2017.06.010",
+    "pdf": "/assets/pdfs/GambleTG_2017_Current_Biology_The_Discovery_of_XY_Sex_Chromosomes_in_a_Boa_and_Python.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Sex Chromosomes"
+    ]
+  },
+  {
+    "id": "2017-29",
+    "year": 2017,
+    "authors": "Lotterhos, Katie E., Daren C. Card, Sara M. Schaal, Liuyang Wang, Caitlin Collins, and Bob Verity",
+    "authorsHtml": "Lotterhos, Katie E., <strong>Daren C. Card</strong>, Sara M. Schaal, Liuyang Wang, Caitlin Collins, and Bob Verity",
+    "title": "Composite Measures of Selection Can Improve the Signal-to-Noise Ratio in Genome Scans",
+    "titleHtml": "Composite Measures of Selection Can Improve the Signal-to-Noise Ratio in Genome Scans",
+    "journal": "Methods in Ecology and Evolution",
+    "details": "8 (6): 717\u201327",
+    "doi": "10.1111/2041-210X.12774",
+    "url": "https://doi.org/10.1111/2041-210X.12774",
+    "pdf": "/assets/pdfs/LotterhosKL_2017_Methods_Ecol_Evol_Composite_measures_of_selection_can_improve_the_signal-to-noise_ratio_in_genome_scans.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Adaptation & Convergence",
+      "Methods & Software"
+    ]
+  },
+  {
+    "id": "2017-30",
+    "year": 2017,
+    "authors": "Schield, Drew R., Richard H. Adams, Daren C. Card, Blair W. Perry, Giulia M. Pasquesi, Tereza Jezkova, Daniel M. Portik, Audra L. Andrew, Carol L. Spencer, Elda E. Sanchez, Matthew K. Fujita, Stephen P. Mackessy, and Todd A. Castoe",
+    "authorsHtml": "Schield, Drew R., Richard H. Adams, <strong>Daren C. Card</strong>, Blair W. Perry, Giulia M. Pasquesi, Tereza Jezkova, Daniel M. Portik, Audra L. Andrew, Carol L. Spencer, Elda E. Sanchez, Matthew K. Fujita, Stephen P. Mackessy, and Todd A. Castoe",
+    "title": "Insight into the Roles of Selection in Speciation from Genomic Patterns of Divergence and Introgression in Secondary Contact in Venomous Rattlesnakes",
+    "titleHtml": "Insight into the Roles of Selection in Speciation from Genomic Patterns of Divergence and Introgression in Secondary Contact in Venomous Rattlesnakes",
+    "journal": "Ecology and Evolution",
+    "details": "7 (11): 3951\u201366",
+    "doi": "10.1002/ece3.2996",
+    "url": "https://doi.org/10.1002/ece3.2996",
+    "pdf": "/assets/pdfs/SchieldDS_2017_Ecol_Evol_Insight_into_the_roles_of_selection_in_speciation_from_genomic_patterns_of_divergence_and_introgression_in_secondary_contact_in_venomous_rattlesnakes.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Adaptation & Convergence",
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2017-31",
+    "year": 2017,
+    "authors": "Adams, Richard H., Drew R. Schield, Daren C. Card, Heath Blackmon, and Todd A. Castoe",
+    "authorsHtml": "Adams, Richard H., Drew R. Schield, <strong>Daren C. Card</strong>, Heath Blackmon, and Todd A. Castoe",
+    "title": "GppFst: Genomic Posterior Predictive Simulations of FST and dXY for Identifying Outlier Loci from Population Genomic Data",
+    "titleHtml": "GppFst: Genomic Posterior Predictive Simulations of FST and dXY for Identifying Outlier Loci from Population Genomic Data",
+    "journal": "Bioinformatics",
+    "details": "33 (9): 1414\u20135",
+    "doi": "10.1093/bioinformatics/btw795",
+    "url": "https://doi.org/10.1093/bioinformatics/btw795",
+    "pdf": "/assets/pdfs/AdamsRA_2017_Bioinformatics_GppFst_-_genomic_posterior_predictive_simulations_of_FST_and_dXY_for_identifying_outlier_loci_from_population_genomic_data.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Sex Chromosomes",
+      "Methods & Software"
+    ]
+  },
+  {
+    "id": "2017-32",
+    "year": 2017,
+    "authors": "Andrew, Audra L., Blair W. Perry, Daren C. Card, Drew R. Schield, Robert P. Ruggiero, Suzanne E. McGaugh, Amit Choudhary, Stephen M. Secor, and Todd A. Castoe",
+    "authorsHtml": "Andrew, Audra L., Blair W. Perry, <strong>Daren C. Card</strong>, Drew R. Schield, Robert P. Ruggiero, Suzanne E. McGaugh, Amit Choudhary, Stephen M. Secor, and Todd A. Castoe",
+    "title": "Growth and Stress Response Mechanisms Underlying Post-Feeding Regenerative Organ Growth in the Burmese Python",
+    "titleHtml": "Growth and Stress Response Mechanisms Underlying Post-Feeding Regenerative Organ Growth in the Burmese Python",
+    "journal": "BMC Genomics",
+    "details": "18 (May): 338",
+    "doi": "10.1186/s12864-017-3743-1",
+    "url": "https://doi.org/10.1186/s12864-017-3743-1",
+    "pdf": "/assets/pdfs/AndrewAA_2017_BMC_Genomics_Growth_and_stress_response_mechanisms_underlying_post-feeding_regenerative_organ_growth_in_the_Burmese_python.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics"
+    ]
+  },
+  {
+    "id": "2017-33",
+    "year": 2017,
+    "authors": "Schott, Ryan K., Bhawandeep Panesar, Daren C. Card, Matthew Preston, Todd A. Castoe, and Belinda S. W. Chang",
+    "authorsHtml": "Schott, Ryan K., Bhawandeep Panesar, <strong>Daren C. Card</strong>, Matthew Preston, Todd A. Castoe, and Belinda S. W. Chang",
+    "title": "Targeted Capture of Complete Coding Regions Across Divergent Species",
+    "titleHtml": "Targeted Capture of Complete Coding Regions Across Divergent Species",
+    "journal": "Genome Biology and Evolution",
+    "details": "9 (2): 398\u2013414",
+    "doi": "10.1093/gbe/evx005",
+    "url": "https://doi.org/10.1093/gbe/evx005",
+    "pdf": "/assets/pdfs/SchottRS_2017_Genome_Biol_Evol_Targeted_Capture_of_Complete_Coding_Regions_across_Divergent_Species.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Methods & Software"
+    ]
+  },
+  {
+    "id": "2017-34",
+    "year": 2017,
+    "authors": "Cox, Robert M., Christian L. Cox, Joel W. McGlothlin, Daren C. Card, Audra L. Andrew, and Todd A. Castoe",
+    "authorsHtml": "Cox, Robert M., Christian L. Cox, Joel W. McGlothlin, <strong>Daren C. Card</strong>, Audra L. Andrew, and Todd A. Castoe",
+    "title": "Hormonally Mediated Increases in Sex-Biased Gene Expression Accompany the Breakdown of Between-Sex Genetic Correlations in a Sexually Dimorphic Lizard",
+    "titleHtml": "Hormonally Mediated Increases in Sex-Biased Gene Expression Accompany the Breakdown of Between-Sex Genetic Correlations in a Sexually Dimorphic Lizard",
+    "journal": "The American Naturalist",
+    "details": "189 (3): 315\u201332",
+    "doi": "10.1086/690105",
+    "url": "https://doi.org/10.1086/690105",
+    "pdf": "/assets/pdfs/CoxRC_2017_The_American_Naturalist_Hormonally_Mediated_Increases_in_Sex-Biased_Gene_Expression_Accompany_the_Breakdown_of_Between-Sex_Genetic_Correlations_in_a_Sexually_Dimorphic_Lizard.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Sex Chromosomes"
+    ]
+  },
+  {
+    "id": "2017-35",
+    "year": 2017,
+    "authors": "Shortt, Jonathan A., Daren C. Card, Drew R. Schield, Yang Liu, Bo Zhong, Todd A. Castoe, Elizabeth J. Carlton, and David D. Pollock",
+    "authorsHtml": "Shortt, Jonathan A., <strong>Daren C. Card</strong>, Drew R. Schield, Yang Liu, Bo Zhong, Todd A. Castoe, Elizabeth J. Carlton, and David D. Pollock",
+    "title": "Whole Genome Amplification and Reduced-Representation Genome Sequencing of Schistosoma Japonicum Miracidia",
+    "titleHtml": "Whole Genome Amplification and Reduced-Representation Genome Sequencing of Schistosoma Japonicum Miracidia",
+    "journal": "PLOS Neglected Tropical Diseases",
+    "details": "11 (1): e0005292",
+    "doi": "10.1371/journal.pntd.0005292",
+    "url": "https://doi.org/10.1371/journal.pntd.0005292",
+    "pdf": "/assets/pdfs/ShorttJS_2017_PLOS_Neglected_Tropical_Diseases_Whole_Genome_Amplification_and_Reduced-Representation_Genome_Sequencing_of_Schistosoma_japonicum_Miracidia.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2017-36",
+    "year": 2017,
+    "authors": "Verity, Robert, Caitlin Collins, Daren C. Card, Sara M. Schaal, Liuyang Wang, and Katie E. Lotterhos",
+    "authorsHtml": "Verity, Robert, Caitlin Collins, <strong>Daren C. Card</strong>, Sara M. Schaal, Liuyang Wang, and Katie E. Lotterhos",
+    "title": "Minotaur: A Platform for the Analysis and Visualization of Multivariate Results from Genome Scans with R Shiny",
+    "titleHtml": "Minotaur: A Platform for the Analysis and Visualization of Multivariate Results from Genome Scans with R Shiny",
+    "journal": "Molecular Ecology Resources",
+    "details": "17 (1): 33\u201343",
+    "doi": "10.1111/1755-0998.12579",
+    "url": "https://doi.org/10.1111/1755-0998.12579",
+    "pdf": "/assets/pdfs/VerityRV_2017_Mol_Ecol_Resour_minotaur_-_A_platform_for_the_analysis_and_visualization_of_multivariate_results_from_genome_scans_with_R_Shiny.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Methods & Software"
+    ]
+  },
+  {
+    "id": "2016-37",
+    "year": 2016,
+    "authors": "Card, Daren C., Drew R. Schield, Richard H. Adams, Andrew B. Corbin, Blair W. Perry, Audra L. Andrew, Giulia I. M. Pasquesi, Eric N. Smith, Tereza Jezkova, Scott M. Boback, Warren Booth, and Todd A. Castoe",
+    "authorsHtml": "<strong>Card, Daren C.</strong>, Drew R. Schield, Richard H. Adams, Andrew B. Corbin, Blair W. Perry, Audra L. Andrew, Giulia I. M. Pasquesi, Eric N. Smith, Tereza Jezkova, Scott M. Boback, Warren Booth, and Todd A. Castoe",
+    "title": "Phylogeographic and Population Genetic Analyses Reveal Multiple Species of Boa and Independent Origins of Insular Dwarfism",
+    "titleHtml": "Phylogeographic and Population Genetic Analyses Reveal Multiple Species of Boa and Independent Origins of Insular Dwarfism",
+    "journal": "Molecular Phylogenetics and Evolution",
+    "details": "102 (September): 104\u201316",
+    "doi": "10.1016/j.ympev.2016.05.034",
+    "url": "https://doi.org/10.1016/j.ympev.2016.05.034",
+    "pdf": "/assets/pdfs/CardDC_2016_Molecular_Phylogenetics_and_Evolution_Phylogeographic_and_population_genetic_analyses_reveal_multiple_species_of_Boa_and_independent_origins_of_insular_dwarfism.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Reptile Genomics",
+      "Adaptation & Convergence",
+      "Phylogenomics"
+    ]
+  },
+  {
+    "id": "2016-38",
+    "year": 2016,
+    "authors": "Streicher, Jeffrey W., Jay P. McEntee, Laura C. Drzich, Daren C. Card, Drew R. Schield, Utpal Smart, Christopher L. Parkinson, Tereza Jezkova, Eric N. Smith, and Todd A. Castoe",
+    "authorsHtml": "Streicher, Jeffrey W., Jay P. McEntee, Laura C. Drzich, <strong>Daren C. Card</strong>, Drew R. Schield, Utpal Smart, Christopher L. Parkinson, Tereza Jezkova, Eric N. Smith, and Todd A. Castoe",
+    "title": "Genetic Surfing, Not Allopatric Divergence, Explains Spatial Sorting of Mitochondrial Haplotypes in Venomous Coralsnakes",
+    "titleHtml": "Genetic Surfing, Not Allopatric Divergence, Explains Spatial Sorting of Mitochondrial Haplotypes in Venomous Coralsnakes",
+    "journal": "Evolution",
+    "details": "70 (7): 1435\u201349",
+    "doi": "10.1111/evo.12967",
+    "url": "https://doi.org/10.1111/evo.12967",
+    "pdf": "/assets/pdfs/StreicherJS_2016_Evolution_Genetic_surfing,_not_allopatric_divergence,_explains_spatial_sorting_of_mitochondrial_haplotypes_in_venomous_coralsnakes.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Phylogenomics",
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2016-39",
+    "year": 2016,
+    "authors": "Adams, Richard H., Heath Blackmon, Jacobo Reyes-Velasco, Drew R. Schield, Daren C. Card, Audra L. Andrew, Nyimah Waynewood, and Todd A. Castoe",
+    "authorsHtml": "Adams, Richard H., Heath Blackmon, Jacobo Reyes-Velasco, Drew R. Schield, <strong>Daren C. Card</strong>, Audra L. Andrew, Nyimah Waynewood, and Todd A. Castoe",
+    "title": "Microsatellite Landscape Evolutionary Dynamics Across 450 Million Years of Vertebrate Genome Evolution",
+    "titleHtml": "Microsatellite Landscape Evolutionary Dynamics Across 450 Million Years of Vertebrate Genome Evolution",
+    "journal": "Genome",
+    "details": "59 (5): 295\u2013310",
+    "doi": "10.1139/gen-2015-0124",
+    "url": "https://doi.org/10.1139/gen-2015-0124",
+    "pdf": "/assets/pdfs/AdamsRA_2016_Genome_Microsatellite_landscape_evolutionary_dynamics_across_450_million_years_of_vertebrate_genome_evolution.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Repeats & Structure"
+    ]
+  },
+  {
+    "id": "2016-40",
+    "year": 2016,
+    "authors": "Schield, Drew R., Matthew R. Walsh, Daren C. Card, Audra L. Andrew, Richard H. Adams, and Todd A. Castoe",
+    "authorsHtml": "Schield, Drew R., Matthew R. Walsh, <strong>Daren C. Card</strong>, Audra L. Andrew, Richard H. Adams, and Todd A. Castoe",
+    "title": "EpiRADseq: Scalable Analysis of Genomewide Patterns of Methylation Using Next-Generation Sequencing",
+    "titleHtml": "EpiRADseq: Scalable Analysis of Genomewide Patterns of Methylation Using Next-Generation Sequencing",
+    "journal": "Methods in Ecology and Evolution",
+    "details": "7 (1): 60\u201369",
+    "doi": "10.1111/2041-210X.12435",
+    "url": "https://doi.org/10.1111/2041-210X.12435",
+    "pdf": "/assets/pdfs/SchieldDS_2016_Methods_Ecol_Evol_EpiRADseq_-_scalable_analysis_of_genomewide_patterns_of_methylation_using_next-generation_sequencing.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Methods & Software"
+    ]
+  },
+  {
+    "id": "2015-41",
+    "year": 2015,
+    "authors": "Andrew, Audra L., Daren C. Card, Robert P. Ruggiero, Drew R. Schield, Richard H. Adams, David D. Pollock, Stephen M. Secor, and Todd A. Castoe",
+    "authorsHtml": "Andrew, Audra L., <strong>Daren C. Card</strong>, Robert P. Ruggiero, Drew R. Schield, Richard H. Adams, David D. Pollock, Stephen M. Secor, and Todd A. Castoe",
+    "title": "Rapid Changes in Gene Expression Direct Rapid Shifts in Intestinal Form and Function in the Burmese Python After Feeding",
+    "titleHtml": "Rapid Changes in Gene Expression Direct Rapid Shifts in Intestinal Form and Function in the Burmese Python After Feeding",
+    "journal": "Physiological Genomics",
+    "details": "47 (5): 147\u201357",
+    "doi": "10.1152/physiolgenomics.00131.2014",
+    "url": "https://doi.org/10.1152/physiolgenomics.00131.2014",
+    "pdf": "/assets/pdfs/AndrewAA_2015_Physiological_Genomics_Rapid_changes_in_gene_expression_direct_rapid_shifts_in_intestinal_form_and_function_in_the_Burmese_python_after_feeding.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics"
+    ]
+  },
+  {
+    "id": "2015-42",
+    "year": 2015,
+    "authors": "Schield, Drew R., Daren C. Card, Richard H. Adams, Tereza Jezkova, Jacobo Reyes-Velasco, F. Nicole Proctor, Carol L. Spencer, Hans-Werner Herrmann, Stephen P. Mackessy, and Todd A. Castoe",
+    "authorsHtml": "Schield, Drew R., <strong>Daren C. Card</strong>, Richard H. Adams, Tereza Jezkova, Jacobo Reyes-Velasco, F. Nicole Proctor, Carol L. Spencer, Hans-Werner Herrmann, Stephen P. Mackessy, and Todd A. Castoe",
+    "title": "Incipient Speciation with Biased Gene Flow Between Two Lineages of the Western Diamondback Rattlesnake (Crotalus Atrox)",
+    "titleHtml": "Incipient Speciation with Biased Gene Flow Between Two Lineages of the Western Diamondback Rattlesnake (Crotalus Atrox)",
+    "journal": "Molecular Phylogenetics and Evolution",
+    "details": "83 (February): 213\u201323",
+    "doi": "10.1016/j.ympev.2014.12.006",
+    "url": "https://doi.org/10.1016/j.ympev.2014.12.006",
+    "pdf": "/assets/pdfs/SchieldDS_2015_Molecular_Phylogenetics_and_Evolution_Incipient_speciation_with_biased_gene_flow_between_two_lineages_of_the_Western_Diamondback_Rattlesnake_(Crotalus_atrox",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Adaptation & Convergence",
+      "Phylogenomics"
+    ]
+  },
+  {
+    "id": "2015-43",
+    "year": 2015,
+    "authors": "Jezkova, Tereza, Brett R. Riddle, Daren C. Card, Drew R. Schield, Mallory E. Eckstut, and Todd A. Castoe",
+    "authorsHtml": "Jezkova, Tereza, Brett R. Riddle, <strong>Daren C. Card</strong>, Drew R. Schield, Mallory E. Eckstut, and Todd A. Castoe",
+    "title": "Genetic Consequences of Postglacial Range Expansion in Two Codistributed Rodents (Genus Dipodomys) Depend on Ecology and Genetic Locus",
+    "titleHtml": "Genetic Consequences of Postglacial Range Expansion in Two Codistributed Rodents (Genus Dipodomys) Depend on Ecology and Genetic Locus",
+    "journal": "Molecular Ecology",
+    "details": "24 (1): 83\u201397",
+    "doi": "10.1111/mec.13012",
+    "url": "https://doi.org/10.1111/mec.13012",
+    "pdf": "/assets/pdfs/JezkovaTJ_2015_Molecular_Ecology_Genetic_consequences_of_postglacial_range_expansion_in_two_codistributed_rodents_(genus_Dipodomys",
+    "firstAuthor": false,
+    "topics": [
+      "Phylogenomics"
+    ]
+  },
+  {
+    "id": "2015-44",
+    "year": 2015,
+    "authors": "Reyes-Velasco, Jacobo, Daren C. Card, Audra L. Andrew, Kyle J. Shaney, Richard H. Adams, Drew R. Schield, Nicholas R. Casewell, Stephen P. Mackessy, and Todd A. Castoe",
+    "authorsHtml": "Reyes-Velasco, Jacobo, <strong>Daren C. Card</strong>, Audra L. Andrew, Kyle J. Shaney, Richard H. Adams, Drew R. Schield, Nicholas R. Casewell, Stephen P. Mackessy, and Todd A. Castoe",
+    "title": "Expression of Venom Gene Homologs in Diverse Python Tissues Suggests a New Model for the Evolution of Snake Venom",
+    "titleHtml": "Expression of Venom Gene Homologs in Diverse Python Tissues Suggests a New Model for the Evolution of Snake Venom",
+    "journal": "Molecular Biology and Evolution",
+    "details": "32 (1): 173\u201383",
+    "doi": "10.1093/molbev/msu294",
+    "url": "https://doi.org/10.1093/molbev/msu294",
+    "pdf": "/assets/pdfs/Reyes-VelascoJR_2015_Mol_Biol_Evol_Expression_of_Venom_Gene_Homologs_in_Diverse_Python_Tissues_Suggests_a_New_Model_for_the_Evolution_of_Snake_Venom.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2014-45",
+    "year": 2014,
+    "authors": "Card, Daren C., Drew R. Schield, Jacobo Reyes-Velasco, Matthew K. Fujita, Audra L. Andrew, Sara J. Oyler-McCance, Jennifer A. Fike, Diana F. Tomback, Robert P. Ruggiero, and Todd A. Castoe",
+    "authorsHtml": "<strong>Card, Daren C.</strong>, Drew R. Schield, Jacobo Reyes-Velasco, Matthew K. Fujita, Audra L. Andrew, Sara J. Oyler-McCance, Jennifer A. Fike, Diana F. Tomback, Robert P. Ruggiero, and Todd A. Castoe",
+    "title": "Two Low Coverage Bird Genomes and a Comparison of Reference-Guided Versus de Novo Genome Assemblies",
+    "titleHtml": "Two Low Coverage Bird Genomes and a Comparison of Reference-Guided Versus de Novo Genome Assemblies",
+    "journal": "PLOS ONE",
+    "details": "9 (9): e106649",
+    "doi": "10.1371/journal.pone.0106649",
+    "url": "https://doi.org/10.1371/journal.pone.0106649",
+    "pdf": "/assets/pdfs/CardDC_2014_PLOS_ONE_Two_Low_Coverage_Bird_Genomes_and_a_Comparison_of_Reference-Guided_versus_De_Novo_Genome_Assemblies.pdf",
+    "firstAuthor": true,
+    "topics": [
+      "Methods & Software"
+    ]
+  },
+  {
+    "id": "2014-46",
+    "year": 2014,
+    "authors": "Gilbert, Cl\u00e9ment, Jesse M. Meik, Daniel Dashevsky, Daren C. Card, Todd A. Castoe, and Sarah Schaack",
+    "authorsHtml": "Gilbert, Cl\u00e9ment, Jesse M. Meik, Daniel Dashevsky, <strong>Daren C. Card</strong>, Todd A. Castoe, and Sarah Schaack",
+    "title": "Endogenous Hepadnaviruses, Bornaviruses and Circoviruses in Snakes",
+    "titleHtml": "Endogenous Hepadnaviruses, Bornaviruses and Circoviruses in Snakes",
+    "journal": "Proceedings of the Royal Society of London B: Biological Sciences",
+    "details": "281 (1791): 20141122",
+    "doi": "10.1098/rspb.2014.1122",
+    "url": "https://doi.org/10.1098/rspb.2014.1122",
+    "pdf": "/assets/pdfs/GilbertCG_2014_Proceedings_of_the_Royal_Society_of_London_B_Biological_Sciences_Endogenous_hepadnaviruses,_bornaviruses_and_circoviruses_in_snakes.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Venom & Immunity"
+    ]
+  },
+  {
+    "id": "2014-47",
+    "year": 2014,
+    "authors": "Shaney, Kyle J., Daren C. Card, Drew R. Schield, Robert P. Ruggiero, David D. Pollock, Stephen P. Mackessy, and Todd A. Castoe",
+    "authorsHtml": "Shaney, Kyle J., <strong>Daren C. Card</strong>, Drew R. Schield, Robert P. Ruggiero, David D. Pollock, Stephen P. Mackessy, and Todd A. Castoe",
+    "title": "Squamate Reptile Genomics and Evolution",
+    "titleHtml": "Squamate Reptile Genomics and Evolution",
+    "journal": "In *Toxinology*, 1\u201318. Springer, Dordrecht",
+    "details": "",
+    "doi": "10.1007/978-94-007-6649-5_34-2",
+    "url": "https://doi.org/10.1007/978-94-007-6649-5_34-2",
+    "pdf": "/assets/pdfs/ShaneyKS_2014_Toxinology_Squamate_Reptile_Genomics_and_Evolution.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics"
+    ]
+  },
+  {
+    "id": "2013-48",
+    "year": 2013,
+    "authors": "Castoe, Todd A., A. P. Jason de Koning, Kathryn T. Hall, Daren C. Card, Drew R. Schield, Matthew K. Fujita, Robert P. Ruggiero, Jack F. Degner, Juan M. Daza, Wanjun Gu, Jacobo Reyes-Velasco, Kyle J. Shaney, Jill M. Castoe, Samuel E. Fox, Alex W. Poole, Daniel Polanco, Jason Dobry, Michael W. Vandewege, Qing Li, Ryan K. Schott, Aur\u00e9lie Kapusta, Patrick Minx, C\u00e9dric Feschotte, Peter Uetz, David A. Ray, Federico G. Hoffmann, Robert Bogden, Eric N. Smith, Belinda S. W. Chang, Freek J. Vonk, Nicholas R. Casewell, Christiaan V. Henkel, Michael K. Richardson, Stephen P. Mackessy, Anne M. Bronikowski, Mark Yandell, Wesley C. Warren, Stephen M. Secor, and David D. Pollock",
+    "authorsHtml": "Castoe, Todd A., A. P. Jason de Koning, Kathryn T. Hall, <strong>Daren C. Card</strong>, Drew R. Schield, Matthew K. Fujita, Robert P. Ruggiero, Jack F. Degner, Juan M. Daza, Wanjun Gu, Jacobo Reyes-Velasco, Kyle J. Shaney, Jill M. Castoe, Samuel E. Fox, Alex W. Poole, Daniel Polanco, Jason Dobry, Michael W. Vandewege, Qing Li, Ryan K. Schott, Aur\u00e9lie Kapusta, Patrick Minx, C\u00e9dric Feschotte, Peter Uetz, David A. Ray, Federico G. Hoffmann, Robert Bogden, Eric N. Smith, Belinda S. W. Chang, Freek J. Vonk, Nicholas R. Casewell, Christiaan V. Henkel, Michael K. Richardson, Stephen P. Mackessy, Anne M. Bronikowski, Mark Yandell, Wesley C. Warren, Stephen M. Secor, and David D. Pollock",
+    "title": "The Burmese Python Genome Reveals the Molecular Basis for Extreme Adaptation in Snakes",
+    "titleHtml": "The Burmese Python Genome Reveals the Molecular Basis for Extreme Adaptation in Snakes",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "details": "110 (51): 20645\u201350",
+    "doi": "10.1073/pnas.1314475110",
+    "url": "https://doi.org/10.1073/pnas.1314475110",
+    "pdf": "/assets/pdfs/CastoeTC_2013_PNAS_The_Burmese_python_genome_reveals_the_molecular_basis_for_extreme_adaptation_in_snakes.pdf",
+    "firstAuthor": false,
+    "topics": [
+      "Reptile Genomics",
+      "Adaptation & Convergence"
+    ]
+  },
+  {
+    "id": "2013-49",
+    "year": 2013,
+    "authors": "",
+    "authorsHtml": "",
+    "title": "Last Updated: 2023-06-02",
+    "titleHtml": "Last Updated: 2023-06-02",
+    "journal": "",
+    "details": "",
+    "doi": "",
+    "url": "",
+    "pdf": "",
+    "firstAuthor": false,
+    "topics": [
+      "Comparative Genomics"
+    ]
+  }
+]

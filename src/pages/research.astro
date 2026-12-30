@@ -1,0 +1,209 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Research"
+  description="Current industry focus and previous academic research spanning chromatin biology, comparative genomics, and evolutionary adaptation."
+>
+  <div class="container">
+    <header class="page-header">
+      <span class="eyebrow">Research</span>
+      <h1>Research Overview</h1>
+      <p class="page-lead">
+        From natural populations and comparative reptile genomics to chromatin biology in human
+        cancer and development—and now stealth-stage biotechnology R&amp;D.
+      </p>
+    </header>
+
+    <div class="draft-note">
+      <span>Draft starter framing</span> &middot; Past academic sections preserve your existing research figures &amp; citations
+    </div>
+
+    <section class="card current-focus">
+      <span class="eyebrow">Current &middot; Industry</span>
+      <h2>Stealth Science Project</h2>
+      <p>
+        I am currently working in industry as a computational biologist on a stealth-stage project.
+        While specific details remain confidential for now, my work draws heavily on the genomic,
+        regulatory, and computational toolkits I developed across my academic career—focused on
+        scalable data analysis, biological discovery, and translating complex genomic signals into
+        actionable insights.
+      </p>
+    </section>
+
+    <section class="research-section">
+      <div class="section-label">Previous Work &middot; Broad Institute of MIT &amp; Harvard</div>
+      <article class="card">
+        <h3>Chromatin Structure &amp; Gene Regulation in Cancer and Development</h3>
+        <p>
+          At the Broad Institute, my research focused on illuminating the biology and evolution of
+          chromatin structure and gene regulation in human cancer and organism development. Working
+          across functional genomics and computational biology, I explored how regulatory elements
+          and three-dimensional genome organization coordinate transcriptional programs across
+          health and disease.
+        </p>
+      </article>
+    </section>
+
+    <section class="research-section">
+      <div class="section-label">Previous Work &middot; Harvard University &amp; UT Arlington</div>
+
+      <article class="feature-row card">
+        <div class="feature-media">
+          <img
+            src="/assets/images/research/lerista_broad_summary.png"
+            alt="Adaptive limb loss in Australian skinks"
+            loading="lazy"
+          />
+        </div>
+        <div class="feature-content">
+          <h3>Genomics of Adaptation</h3>
+          <p>
+            During my Ph.D. at UT Arlington, I used combinations of genomic data to examine rapid
+            adaptation to novel ecological conditions in invasive Florida Burmese pythons
+            (<a href="https://doi.org/10.1111/mec.14885" target="_blank" rel="noopener">Card <em>et al.</em>, 2018, <em>Molecular Ecology</em></a>)
+            and the repeated evolution of island dwarf phenotypes in Central American boa
+            constrictors
+            (<a href="https://doi.org/10.1093/gbe/evz226" target="_blank" rel="noopener">Card <em>et al.</em>, 2019, <em>Genome Biology &amp; Evolution</em></a>).
+            As a postdoctoral fellow at Harvard University, I investigated interspecies differences
+            in limb morphology in the Australian skink genus <em>Lerista</em>—combining whole-genome,
+            morphological, and embryonic functional genomic data to study limb reduction and loss.
+          </p>
+        </div>
+      </article>
+
+      <article class="feature-row card reverse">
+        <div class="feature-media">
+          <img
+            src="/assets/images/research/boa_convergence_summary.png"
+            alt="Convergent island dwarfism in boas"
+            loading="lazy"
+          />
+        </div>
+        <div class="feature-content">
+          <h3>Convergent Evolution</h3>
+          <p>
+            Convergent evolution provides some of the strongest evidence for natural selection. My
+            research investigated systems where phenotypic convergence is mediated by molecular
+            convergence, including repeated evolution of island dwarfism in Central American boa
+            constrictors
+            (<a href="https://doi.org/10.1016/j.ympev.2016.05.034" target="_blank" rel="noopener">Card <em>et al.</em>, 2016, <em>MPE</em></a>;
+            <a href="https://doi.org/10.1093/gbe/evz226" target="_blank" rel="noopener">Card <em>et al.</em>, 2019, <em>GBE</em></a>)
+            and independent origins of limb reduction across <em>Lerista</em> clades.
+          </p>
+        </div>
+      </article>
+
+      <article class="feature-row card">
+        <div class="feature-media">
+          <img
+            src="/assets/images/research/squamate_repeat_structure.png"
+            alt="Squamate reptile repeat landscapes"
+            loading="lazy"
+          />
+        </div>
+        <div class="feature-content">
+          <h3>Genome Structure, Function &amp; Evolution</h3>
+          <p>
+            I contributed to generating foundational genomic resources for squamate reptiles,
+            including the Burmese python—the first snake genome
+            (<a href="https://doi.org/10.1073/pnas.1314475110" target="_blank" rel="noopener">Castoe <em>et al.</em>, 2013, <em>PNAS</em></a>),
+            the garter snake
+            (<a href="https://doi.org/10.1093/gbe/evy157" target="_blank" rel="noopener">Perry/Card <em>et al.</em>, 2018, <em>GBE</em></a>),
+            and the prairie rattlesnake—the first chromosome-scale squamate assembly
+            (<a href="https://doi.org/10.1101/gr.240952.118" target="_blank" rel="noopener">Schield <em>et al.</em>, 2019, <em>Genome Research</em></a>),
+            as well as cross-vertebrate microsatellite and repeat landscape evolution
+            (<a href="https://doi.org/10.1139/gen-2015-0124" target="_blank" rel="noopener">Adams <em>et al.</em>, 2016, <em>Genome</em></a>;
+            <a href="https://doi.org/10.1038/s41467-018-05279-1" target="_blank" rel="noopener">Pasquesi <em>et al.</em>, 2018, <em>Nature Communications</em></a>).
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <div class="research-cta">
+      <a href="/publications/" class="btn btn-primary">Browse All 49 Publications &rarr;</a>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .current-focus {
+    background: var(--accent-soft);
+    border-color: color-mix(in srgb, var(--accent) 28%, transparent);
+    margin-bottom: 2.5rem;
+  }
+
+  .current-focus h2 {
+    margin-top: 0;
+  }
+
+  .current-focus p {
+    margin-bottom: 0;
+    color: var(--text);
+  }
+
+  .research-section {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .section-label {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .feature-row {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 1.75rem;
+    align-items: center;
+  }
+
+  .feature-row.reverse {
+    grid-template-columns: 1fr 340px;
+  }
+
+  .feature-row.reverse .feature-media {
+    order: 2;
+  }
+
+  .feature-media img {
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border);
+    background: #fff;
+  }
+
+  .feature-content h3 {
+    margin-top: 0;
+  }
+
+  .feature-content p {
+    margin-bottom: 0;
+    font-size: 0.96rem;
+  }
+
+  .research-cta {
+    margin-top: 2.5rem;
+    text-align: center;
+  }
+
+  @media (max-width: 820px) {
+    .feature-row,
+    .feature-row.reverse {
+      grid-template-columns: 1fr;
+    }
+
+    .feature-row.reverse .feature-media {
+      order: 0;
+    }
+  }
+</style>
